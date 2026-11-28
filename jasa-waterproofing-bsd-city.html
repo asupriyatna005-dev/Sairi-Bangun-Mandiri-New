@@ -304,6 +304,35 @@
 </section>
 
 </main>
+  
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const menuToggle = document.querySelector(".bsd-menu-toggle");
+  const nav = document.querySelector(".bsd-nav");
+  const dropdown = document.querySelector(".bsd-dropdown");
+  const dropdownToggle = document.querySelector(".bsd-dropdown-toggle");
+
+  menuToggle.addEventListener("click", function () {
+    const open = nav.classList.toggle("is-open");
+    menuToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+
+  dropdownToggle.addEventListener("click", function () {
+    const open = dropdown.classList.toggle("active");
+    dropdownToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+
+  nav.querySelectorAll("a").forEach(function (link) {
+    link.addEventListener("click", function () {
+      nav.classList.remove("is-open");
+      dropdown.classList.remove("active");
+      menuToggle.setAttribute("aria-expanded", "false");
+      dropdownToggle.setAttribute("aria-expanded", "false");
+    });
+  });
+});
+</script>
+
 </body>
 </html>
 
