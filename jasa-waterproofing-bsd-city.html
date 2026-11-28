@@ -120,6 +120,30 @@
 .bsd-trust-item strong{display:block;color:#f3b719;font-size:16px;margin:1px 0 6px}
 .bsd-trust-item p{font-size:12px;line-height:1.6;color:#e2eaf2;margin:0}
 
+
+/* KARTU LAYANAN BSD CITY */
+.bsd-page #layanan-bsd .bsd-card{padding:0;overflow:hidden;border:1px solid #e1e7ed;border-radius:12px;background:#fff;box-shadow:0 5px 18px rgba(8,41,75,.06);transition:transform .25s ease,box-shadow .25s ease}
+.bsd-page #layanan-bsd .bsd-card:hover{transform:translateY(-4px);box-shadow:0 12px 25px rgba(8,41,75,.12)}
+.bsd-page #layanan-bsd .bsd-service-image{width:100%;height:190px;background-size:cover;background-position:center;background-repeat:no-repeat}
+.bsd-page #layanan-bsd .img-membrane{background-image:url("assets/images/membran_bakar.jpg")}
+.bsd-page #layanan-bsd .img-coating{background-image:url("assets/images/waterproofing_coating.jpg")}
+.bsd-page #layanan-bsd .img-injection{background-image:url("assets/images/injeksi_beton.jpg")}
+.bsd-page #layanan-bsd .img-grouting{background-image:url("assets/images/grouting_system.jpg")}
+.bsd-page #layanan-bsd .img-epoxy{background-image:url("assets/images/epoxy_lantai.jpg")}
+.bsd-page #layanan-bsd .img-coring{background-image:url("assets/images/coring_beton.jpg")}
+.bsd-page #layanan-bsd .bsd-service-body{padding:18px 20px 20px}
+.bsd-page #layanan-bsd .bsd-card h3{font-size:18px;line-height:1.4;margin:0 0 8px;color:#08294b}
+.bsd-page #layanan-bsd .bsd-service-icon{display:inline;margin-left:5px;font-size:19px;vertical-align:middle}
+.bsd-page #layanan-bsd .bsd-card p{font-size:12px;line-height:1.65;color:#5b6875;margin:0 0 12px}
+.bsd-page #layanan-bsd .bsd-service-details{border-top:1px solid #e8edf2;padding-top:10px}
+.bsd-page #layanan-bsd .bsd-service-details summary{display:flex;align-items:center;justify-content:space-between;gap:10px;list-style:none;cursor:pointer;color:#a87900;font-size:12px;font-weight:700}
+.bsd-page #layanan-bsd .bsd-service-details summary::-webkit-details-marker{display:none}
+.bsd-page #layanan-bsd .bsd-service-details summary:after{content:"→";font-size:19px;line-height:1;transition:transform .2s ease}
+.bsd-page #layanan-bsd .bsd-service-details[open] summary:after{transform:rotate(90deg)}
+.bsd-page #layanan-bsd .bsd-service-details .bsd-service-full{padding-top:10px}
+.bsd-page #layanan-bsd .bsd-service-details .bsd-service-full p{margin:0;font-size:12px;line-height:1.7;color:#526171}
+@media(max-width:760px){.bsd-page #layanan-bsd .bsd-service-image{height:180px}.bsd-page #layanan-bsd .bsd-service-body{padding:16px}}
+  
 @media(max-width:760px){
 .bsd-trust{padding:20px 0}
 .bsd-trust-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
@@ -261,46 +285,102 @@
 </div>
 </section>
 
+
 <section class="bsd-section bsd-light" id="layanan-bsd">
-<div class="container">
-<h2>Layanan Waterproofing dan Perbaikan Bangunan</h2>
-<p>Berbagai layanan Sairi Bangun Mandiri untuk kebutuhan waterproofing dan perbaikan konstruksi bangunan.</p>
+  <div class="container">
+    <h2>Layanan Waterproofing dan Perbaikan Bangunan</h2>
+    <p>Berbagai layanan Sairi Bangun Mandiri untuk kebutuhan waterproofing dan perbaikan konstruksi bangunan.</p>
 
-<div class="bsd-grid">
+    <div class="bsd-grid">
 
-<article class="bsd-card">
-<h3>Membran Bakar <span class="bsd-service-icon">🔥</span></h3>
-<p>Sistem waterproofing dengan pilihan Sanded Non-Exposed, Granule Exposed, dan Membran Tempel yang disesuaikan dengan kondisi dan kebutuhan area.</p>
-</article>
+      <article class="bsd-card">
+        <div class="bsd-service-image img-membrane"></div>
+        <div class="bsd-service-body">
+          <h3>Membran Bakar <span class="bsd-service-icon">🔥</span></h3>
+          <p>Sistem waterproofing untuk perlindungan dak dan permukaan beton dari kebocoran.</p>
+          <details class="bsd-service-details">
+            <summary>Lihat Detail Layanan</summary>
+            <div class="bsd-service-full">
+              <p>Sistem waterproofing dengan pilihan Sanded Non-Exposed, Granule Exposed, dan Membran Tempel yang disesuaikan dengan kondisi dan kebutuhan area.</p>
+            </div>
+          </details>
+        </div>
+      </article>
 
-<article class="bsd-card">
-<h3>Waterproofing Coating <span class="bsd-service-icon">💧</span></h3>
-<p>Jasa waterproofing coating untuk membantu mengatasi dak bocor, rembesan pada atap, dinding, kamar mandi, dan permukaan beton. Sistem coating diaplikasikan sebagai lapisan pelindung kedap air untuk membantu mencegah kebocoran dan melindungi permukaan bangunan dari paparan air dan kelembapan.</p>
-</article>
+      <article class="bsd-card">
+        <div class="bsd-service-image img-coating"></div>
+        <div class="bsd-service-body">
+          <h3>Waterproofing Coating <span class="bsd-service-icon">💧</span></h3>
+          <p>Lapisan pelindung kedap air untuk dak, atap, dinding, dan area beton.</p>
+          <details class="bsd-service-details">
+            <summary>Lihat Detail Layanan</summary>
+            <div class="bsd-service-full">
+              <p>Jasa waterproofing coating untuk membantu mengatasi dak bocor, rembesan pada atap, dinding, kamar mandi, dan permukaan beton. Sistem coating diaplikasikan sebagai lapisan pelindung kedap air untuk membantu mencegah kebocoran dan melindungi permukaan bangunan dari paparan air dan kelembapan.</p>
+            </div>
+          </details>
+        </div>
+      </article>
 
-<article class="bsd-card">
-<h3>Injeksi Beton <span class="bsd-service-icon">💉</span></h3>
-<p>Jasa injeksi beton untuk mengatasi kebocoran, rembesan, dan retak pada struktur beton bangunan. Metode injeksi menggunakan material khusus yang disesuaikan dengan kondisi keretakan dan kebutuhan perbaikan beton, sehingga membantu menutup jalur air dan mengurangi rembesan. Pekerjaan ini dapat diterapkan pada dinding beton, dak, basement, kolam, dan bagian struktur bangunan lainnya yang mengalami kebocoran atau keretakan.</p>
-</article>
+      <article class="bsd-card">
+        <div class="bsd-service-image img-injection"></div>
+        <div class="bsd-service-body">
+          <h3>Injeksi Beton <span class="bsd-service-icon">💉</span></h3>
+          <p>Penanganan kebocoran, rembesan, dan retakan pada struktur beton.</p>
+          <details class="bsd-service-details">
+            <summary>Lihat Detail Layanan</summary>
+            <div class="bsd-service-full">
+              <p>Jasa injeksi beton untuk mengatasi kebocoran, rembesan, dan retak pada struktur beton bangunan. Metode injeksi menggunakan material khusus yang disesuaikan dengan kondisi keretakan dan kebutuhan perbaikan beton, sehingga membantu menutup jalur air dan mengurangi rembesan. Pekerjaan ini dapat diterapkan pada dinding beton, dak, basement, kolam, dan bagian struktur bangunan lainnya yang mengalami kebocoran atau keretakan.</p>
+            </div>
+          </details>
+        </div>
+      </article>
 
-<article class="bsd-card">
-<h3>Grouting System <span class="bsd-service-icon">🧱</span></h3>
-<p>Jasa grouting system untuk mengisi celah, rongga, nat, dan retakan pada beton serta membantu mengatasi rembesan dan kebocoran pada berbagai konstruksi. Grouting dapat digunakan untuk perbaikan kolam renang, kolam ikan, lantai, dinding, dan struktur beton lainnya dengan material khusus yang disesuaikan dengan kondisi area untuk membantu meningkatkan kekuatan dan ketahanan terhadap air.</p>
-</article>
+      <article class="bsd-card">
+        <div class="bsd-service-image img-grouting"></div>
+        <div class="bsd-service-body">
+          <h3>Grouting System <span class="bsd-service-icon">🧱</span></h3>
+          <p>Pengisian celah dan rongga beton untuk membantu mengatasi rembesan.</p>
+          <details class="bsd-service-details">
+            <summary>Lihat Detail Layanan</summary>
+            <div class="bsd-service-full">
+              <p>Jasa grouting system untuk mengisi celah, rongga, nat, dan retakan pada beton serta membantu mengatasi rembesan dan kebocoran pada berbagai konstruksi. Grouting dapat digunakan untuk perbaikan kolam renang, kolam ikan, lantai, dinding, dan struktur beton lainnya dengan material khusus yang disesuaikan dengan kondisi area untuk membantu meningkatkan kekuatan dan ketahanan terhadap air.</p>
+            </div>
+          </details>
+        </div>
+      </article>
 
-<article class="bsd-card">
-<h3>Epoxy Lantai <span class="bsd-service-icon">✨</span></h3>
-<p>Jasa epoxy lantai untuk memberikan lapisan permukaan yang kuat, rapi, dan mudah dibersihkan. Epoxy dapat digunakan pada berbagai area seperti gudang, pabrik, garasi, area komersial, dan kebutuhan lantai lainnya dengan pilihan sistem yang disesuaikan dengan kondisi permukaan.</p>
-</article>
+      <article class="bsd-card">
+        <div class="bsd-service-image img-epoxy"></div>
+        <div class="bsd-service-body">
+          <h3>Epoxy Lantai <span class="bsd-service-icon">✨</span></h3>
+          <p>Lapisan lantai yang kuat, rapi, dan mudah dibersihkan untuk berbagai kebutuhan.</p>
+          <details class="bsd-service-details">
+            <summary>Lihat Detail Layanan</summary>
+            <div class="bsd-service-full">
+              <p>Jasa epoxy lantai untuk memberikan lapisan permukaan yang kuat, rapi, dan mudah dibersihkan. Epoxy dapat digunakan pada berbagai area seperti gudang, pabrik, garasi, area komersial, dan kebutuhan lantai lainnya dengan pilihan sistem yang disesuaikan dengan kondisi permukaan.</p>
+            </div>
+          </details>
+        </div>
+      </article>
 
-<article class="bsd-card">
-<h3>Coring Beton <span class="bsd-service-icon">🏗️</span></h3>
-<p>Jasa coring beton untuk membuat lubang pada struktur beton secara presisi untuk kebutuhan instalasi, jalur pipa, kabel, ventilasi, dan pekerjaan konstruksi lainnya. Metode coring menggunakan peralatan khusus untuk menghasilkan lubang dengan ukuran dan kedalaman yang disesuaikan dengan kebutuhan pekerjaan.</p>
-</article>
+      <article class="bsd-card">
+        <div class="bsd-service-image img-coring"></div>
+        <div class="bsd-service-body">
+          <h3>Coring Beton <span class="bsd-service-icon">🏗️</span></h3>
+          <p>Pembuatan lubang beton secara presisi untuk kebutuhan instalasi dan konstruksi.</p>
+          <details class="bsd-service-details">
+            <summary>Lihat Detail Layanan</summary>
+            <div class="bsd-service-full">
+              <p>Jasa coring beton untuk membuat lubang pada struktur beton secara presisi untuk kebutuhan instalasi, jalur pipa, kabel, ventilasi, dan pekerjaan konstruksi lainnya. Metode coring menggunakan peralatan khusus untuk menghasilkan lubang dengan ukuran dan kedalaman yang disesuaikan dengan kebutuhan pekerjaan.</p>
+            </div>
+          </details>
+        </div>
+      </article>
 
-</div>
-</div>
+    </div>
+  </div>
 </section>
+
 
 <section class="bsd-section">
 <div class="container">
