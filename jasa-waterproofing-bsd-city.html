@@ -139,6 +139,22 @@
 .bsd-page #layanan-bsd .bsd-service-details .bsd-service-full p{margin:0;font-size:12px;line-height:1.7;color:#526171}
 @media(max-width:760px){.bsd-page #layanan-bsd .bsd-service-image{height:180px}.bsd-page #layanan-bsd .bsd-service-body{padding:16px}}
 
+
+/* GALLERY PROMO BSD CITY */
+.bsd-gallery-promo{position:relative;text-align:center;margin:0 auto 28px;max-width:650px;padding:0 12px}
+.bsd-gallery-preview{display:flex;justify-content:center;align-items:center;gap:12px;margin:0 auto -28px;position:relative;z-index:1}
+.bsd-gallery-preview img{width:30%;height:105px;object-fit:cover;border:5px solid #fff;border-radius:12px;box-shadow:0 5px 16px rgba(8,41,75,.16);transform:rotate(-4deg)}
+.bsd-gallery-preview img:nth-child(2){height:120px;transform:translateY(-8px);z-index:2}
+.bsd-gallery-preview img:nth-child(3){transform:rotate(4deg)}
+.bsd-gallery-button{position:relative;z-index:3;display:inline-flex;align-items:center;justify-content:center;gap:13px;padding:15px 24px;background:#08294b;color:#fff!important;border:2px solid #f3b719;border-radius:50px;text-decoration:none!important;box-shadow:0 8px 22px rgba(8,41,75,.24);transition:all .25s ease}
+.bsd-gallery-button:hover{background:#0d3a63;transform:translateY(-3px);box-shadow:0 12px 26px rgba(8,41,75,.3)}
+.bsd-gallery-icon{font-size:25px;color:#f3b719;line-height:1}
+.bsd-gallery-text{font-size:16px;font-weight:800;letter-spacing:.2px}
+.bsd-gallery-arrow{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:#f3b719;color:#08294b;font-size:25px;font-weight:700;line-height:1;transition:transform .25s ease}
+.bsd-gallery-button:hover .bsd-gallery-arrow{transform:translateX(4px)}
+.bsd-gallery-caption{position:relative;z-index:2;display:table;margin:8px auto 0;padding:5px 17px;background:#f3b719;color:#fff;border-radius:20px;font-size:12px;font-style:italic;font-weight:600}
+@media(max-width:600px){.bsd-gallery-promo{margin-bottom:24px}.bsd-gallery-preview img{height:75px;border-width:4px}.bsd-gallery-preview img:nth-child(2){height:88px}.bsd-gallery-button{gap:9px;padding:12px 17px}.bsd-gallery-text{font-size:13px}.bsd-gallery-icon{font-size:21px}.bsd-gallery-arrow{width:30px;height:30px;font-size:21px}.bsd-gallery-caption{font-size:11px}}
+
   
 @media(max-width:760px){
 .bsd-trust{padding:20px 0}
@@ -380,6 +396,24 @@
 
 <section class="bsd-section">
 <div class="container">
+
+  
+<div class="bsd-gallery-promo">
+  <div class="bsd-gallery-preview">
+    <img src="assets/images/membran_bakar.jpg" alt="Hasil pekerjaan membran bakar SBM">
+    <img src="assets/images/waterproofing_coating.jpg" alt="Hasil pekerjaan waterproofing coating SBM">
+    <img src="assets/images/injeksi_beton.jpg" alt="Hasil pekerjaan injeksi beton SBM">
+  </div>
+
+  <a href="/portfolio.html" class="bsd-gallery-button">
+    <span class="bsd-gallery-icon">▧</span>
+    <span class="bsd-gallery-text">Lihat Gallery Pekerjaan</span>
+    <span class="bsd-gallery-arrow">→</span>
+  </a>
+
+  <p class="bsd-gallery-caption">Lihat hasil nyata dari berbagai proyek kami</p>
+</div>
+
 <h2>Area Layanan di Sekitar BSD City</h2>
 <p>Selain BSD City, Anda juga dapat mengonsultasikan kebutuhan pekerjaan waterproofing untuk lokasi di kawasan sekitar, antara lain:</p>
 <ul class="bsd-list">
