@@ -8,7 +8,10 @@ menuToggle?.addEventListener("click", () => {
 });
 
 document.querySelectorAll(".nav a").forEach(link => {
-  link.addEventListener("click", () => nav.classList.remove("open"));
+  link.addEventListener("click", (e) => {
+    if (link.closest(".nav-dropdown")) return;
+    nav.classList.remove("open");
+  });
 });
 
 const yearEl = document.getElementById("year");
