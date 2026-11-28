@@ -22,9 +22,6 @@
 
 
 <style>
-.bsd-card-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
-.bsd-card-heading h3{margin:0}
-.bsd-service-icon{font-size:27px;flex-shrink:0}
 .bsd-page{font-family:Inter,sans-serif;color:#183047}
 .bsd-page .container{width:min(1120px,92%);margin:auto}
 .bsd-section:not(.bsd-light)+.bsd-section.bsd-light{padding-top:15px}
@@ -87,6 +84,9 @@
 #layanan-bsd .container{width:min(1120px,92%);margin:0 auto}
 #layanan-bsd h2,#layanan-bsd> .container>p{margin-left:0;text-align:left}
 #layanan-bsd .bsd-grid{width:100%;margin:25px 0 0}
+.bsd-card .bsd-card-heading{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:space-between!important;width:100%;gap:12px;margin-bottom:10px}
+.bsd-card .bsd-card-heading h3{display:block!important;flex:1;margin:0!important}
+.bsd-card .bsd-card-heading .bsd-service-icon{display:block!important;flex:0 0 auto;margin:0 0 0 auto!important;font-size:27px;line-height:1}
   
 /* TRUST BAR SBM */
 .bsd-trust{background:#061f39;padding:28px 0;color:#fff;border-top:1px solid #f3b719}
