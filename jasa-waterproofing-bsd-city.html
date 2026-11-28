@@ -167,6 +167,24 @@
 @media(max-width:600px){.bsd-gallery-promo{padding:25px 12px 17px;margin-bottom:24px}}
 
 
+/* TOMBOL GALLERY GOLD */
+.bsd-gallery-button{position:relative;z-index:2;display:inline-flex;align-items:center;justify-content:center;gap:13px;padding:15px 24px;background:linear-gradient(135deg,#ffd45c 0%,#f3b719 55%,#e9a900 100%);color:#08294b!important;border:1px solid #e4a600;border-radius:50px;text-decoration:none!important;box-shadow:0 8px 22px rgba(160,112,0,.22);animation:bsd-gallery-float 2.8s ease-in-out infinite;transition:background .25s ease,box-shadow .25s ease}
+.bsd-gallery-button:hover{background:linear-gradient(135deg,#ffe18a,#ffc62d);color:#08294b!important;box-shadow:0 12px 26px rgba(160,112,0,.3)}
+.bsd-gallery-icon{font-size:25px;color:#08294b;line-height:1}
+.bsd-gallery-text{font-size:16px;font-weight:800;letter-spacing:.2px;color:#08294b}
+.bsd-gallery-arrow{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:#08294b;color:#fff;font-size:25px;font-weight:700;line-height:1;transition:transform .25s ease}
+.bsd-gallery-button:hover .bsd-gallery-arrow{transform:translateX(4px)}
+@keyframes bsd-gallery-float{0%,100%{transform:translateY(0);box-shadow:0 8px 22px rgba(160,112,0,.22),0 0 0 0 rgba(243,183,25,.25)}50%{transform:translateY(-5px);box-shadow:0 13px 26px rgba(160,112,0,.25),0 0 0 7px rgba(243,183,25,0)}}
+@media(prefers-reduced-motion:reduce){.bsd-gallery-button{animation:none}}
+
+
+/* ANIMASI FLOATING TOMBOL GALLERY */
+.bsd-gallery-button{animation:bsd-gallery-float 2.8s ease-in-out infinite;box-shadow:0 8px 22px rgba(8,41,75,.22),0 0 0 0 rgba(243,183,25,.35)}
+@keyframes bsd-gallery-float{0%,100%{transform:translateY(0);box-shadow:0 8px 22px rgba(8,41,75,.22),0 0 0 0 rgba(243,183,25,.25)}50%{transform:translateY(-5px);box-shadow:0 13px 26px rgba(8,41,75,.25),0 0 0 7px rgba(243,183,25,0)}}
+.bsd-gallery-button:hover{animation-play-state:paused;transform:translateY(-3px)}
+@media(prefers-reduced-motion:reduce){.bsd-gallery-button{animation:none}}
+
+  
 @media(max-width:760px){
 .bsd-trust{padding:20px 0}
 .bsd-trust-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
