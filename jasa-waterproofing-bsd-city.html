@@ -24,9 +24,26 @@
 <style>
 .bsd-page{font-family:Inter,sans-serif;color:#183047}
 .bsd-page .container{width:min(1120px,92%);margin:auto}
-.bsd-header{background:#fff;padding:12px 0;box-shadow:0 2px 12px #0000000d}
-.bsd-header-inner{display:flex;align-items:center;min-height:68px}
-.bsd-logo{display:block;width:180px;height:auto;max-height:80px;object-fit:contain}
+
+.bsd-header{position:sticky;top:0;z-index:9999;background:#08294b;padding:8px 0;border-bottom:2px solid #f3b719;box-shadow:0 4px 18px #0003}
+.bsd-header-inner{position:relative;display:flex;align-items:center;justify-content:space-between;min-height:70px;gap:25px}
+.bsd-brand{display:flex;align-items:center;flex-shrink:0}
+.bsd-logo{display:block;width:155px;height:auto;max-height:65px;object-fit:contain}
+.bsd-nav{display:flex;align-items:center;gap:27px;margin-left:auto}
+.bsd-nav>a,.bsd-dropdown-toggle{display:flex;align-items:center;color:#fff;text-decoration:none;font-family:Inter,sans-serif;font-size:13px;font-weight:600;white-space:nowrap;transition:.2s}
+.bsd-nav>a:not(.bsd-nav-wa):hover,.bsd-dropdown-toggle:hover{color:#f3b719}
+.bsd-dropdown{position:relative}
+.bsd-dropdown-toggle{gap:6px;background:none;border:0;padding:12px 0;cursor:pointer}
+.bsd-dropdown-toggle span{color:#f3b719;font-size:11px}
+.bsd-dropdown-menu{display:none;position:absolute;top:100%;left:-15px;min-width:210px;background:#fff;padding:8px;border-top:3px solid #f3b719;border-radius:0 0 8px 8px;box-shadow:0 12px 25px #0003}
+.bsd-dropdown-menu a{display:block;padding:11px 13px;color:#08294b;text-decoration:none;font-size:12px;font-weight:600;white-space:nowrap}
+.bsd-dropdown-menu a:hover{background:#f1f5f9;color:#0d3a63}
+.bsd-dropdown:hover .bsd-dropdown-menu,.bsd-dropdown:focus-within .bsd-dropdown-menu,.bsd-dropdown.active .bsd-dropdown-menu{display:block}
+.bsd-nav .bsd-nav-wa{background:#f3b719;color:#08294b;padding:12px 17px;border-radius:6px;font-weight:800}
+.bsd-nav .bsd-nav-wa:hover{background:#ffc62d;color:#08294b}
+.bsd-menu-toggle{display:none;background:none;border:0;padding:8px;cursor:pointer}
+.bsd-menu-toggle span{display:block;width:25px;height:2px;background:#f3b719;margin:6px 0;border-radius:2px}
+@media(max-width:800px){.bsd-header-inner{min-height:62px}.bsd-logo{width:145px}.bsd-menu-toggle{display:block;margin-left:auto}.bsd-nav{display:none;position:absolute;top:100%;left:-4.35%;right:-4.35%;width:108.7%;margin:0;padding:15px 5%;background:#08294b;border-top:1px solid #ffffff20;box-shadow:0 12px 20px #0003;align-items:stretch;flex-direction:column;gap:0}.bsd-nav.is-open{display:flex}.bsd-nav>a:not(.bsd-nav-wa){padding:13px 4px;border-bottom:1px solid #ffffff18}.bsd-dropdown{width:100%}.bsd-dropdown-toggle{width:100%;justify-content:space-between;padding:13px 4px;border-bottom:1px solid #ffffff18}.bsd-dropdown-menu{display:none;position:static;min-width:0;width:100%;padding:5px 8px;background:#fff;border:0;border-left:2px solid #f3b719;border-radius:0;box-shadow:none}.bsd-dropdown.active .bsd-dropdown-menu{display:block}.bsd-dropdown-menu a{padding:11px 12px}.bsd-nav .bsd-nav-wa{justify-content:center;margin-top:13px;text-align:center}}
 .bsd-hero{position:relative;min-height:590px;display:flex;align-items:center;padding:75px 0;background-image:linear-gradient(90deg,rgba(4,28,53,.96) 0%,rgba(4,28,53,.78) 32%,rgba(4,28,53,.20) 65%,rgba(4,28,53,.03) 100%),url('/assets/images/hero-bsd-city.png');background-size:cover;background-position:85% center;background-repeat:no-repeat;color:#fff;overflow:hidden}
 .bsd-hero-content{position:relative;z-index:2;max-width:1200px;width:100%}
 .bsd-page .bsd-eyebrow{display:inline-block;color:#f3b719;font-size:14px;font-weight:800;letter-spacing:1.5px;margin:0 0 18px}
