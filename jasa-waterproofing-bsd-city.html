@@ -101,6 +101,12 @@
 #layanan-bsd h2,#layanan-bsd>.container>p{margin-left:0;text-align:left}
 #layanan-bsd .bsd-grid{width:100%;margin:25px 0 0}
 
+  /* FLOATING WHATSAPP */
+.bsd-wa-float{position:fixed;right:22px;bottom:24px;width:58px;height:58px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;z-index:9999;box-shadow:0 4px 14px rgba(0,0,0,.25);transition:transform .3s ease;animation:bsd-wa-pulse 2s infinite}
+.bsd-wa-float:hover{transform:scale(1.08)}
+.bsd-wa-float svg{width:31px;height:31px;fill:#fff}
+@keyframes bsd-wa-pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.45),0 4px 14px rgba(0,0,0,.25)}70%{box-shadow:0 0 0 12px rgba(37,211,102,0),0 4px 14px rgba(0,0,0,.25)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0),0 4px 14px rgba(0,0,0,.25)}}
+
 /* JUDUL LAYANAN DAN IKON */
 .bsd-page #layanan-bsd .bsd-card h3{display:block!important;margin:0 0 10px!important;padding:0!important;font-size:19px;line-height:1.4}
 .bsd-page #layanan-bsd .bsd-card h3 .bsd-service-icon{display:inline!important;position:static!important;float:none!important;margin:0 0 0 7px!important;padding:0!important;font-size:22px;line-height:1;vertical-align:middle;white-space:nowrap}
