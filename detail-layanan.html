@@ -105,6 +105,63 @@
     @media(max-width:650px){.dl-hero{min-height:390px;background-position:65% center}.dl-hero-inner{width:calc(100% - 30px);padding:54px 0}.dl-hero h1{font-size:36px}.dl-hero p:not(.dl-kicker){font-size:13px}.dl-container{width:calc(100% - 30px)}.dl-service-area{padding:16px 0 48px}.dl-service-tabs{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-bottom:25px}.dl-service-tab{min-height:58px;justify-content:flex-start;font-size:11px;padding:10px}.dl-intro{grid-template-columns:1fr;gap:18px}.dl-intro h2{font-size:32px}.dl-lead{font-size:15px}.dl-main-image{height:230px;grid-row:1}.dl-highlight{padding:13px}.dl-subnav{display:grid;grid-template-columns:repeat(2,1fr);gap:5px;margin:22px 0}.dl-subnav a{min-width:0;padding:10px 6px;font-size:10px}.dl-section-heading h3{font-size:19px}.dl-content-section{padding:22px 0}.dl-content-section p{font-size:13px}.dl-two-col{grid-template-columns:1fr;gap:12px}.dl-number-list{grid-template-columns:1fr}.dl-material-grid{grid-template-columns:1fr 1fr}.dl-material-card img{height:110px}.dl-cta-inline{align-items:flex-start;flex-direction:column;padding:19px}.dl-process-grid{grid-template-columns:1fr 1fr}.dl-process-step{padding:14px 9px}.dl-process h2,.dl-gallery h2{font-size:24px}.dl-gallery-grid a{height:125px}.dl-bottom-cta .dl-container{align-items:flex-start;flex-direction:column}.dl-footer-inner{align-items:flex-start;flex-direction:column}.dl-wa-float{right:16px;bottom:18px;width:54px;height:54px}}
     @media(max-width:390px){.dl-material-grid{grid-template-columns:1fr}.dl-process-grid{grid-template-columns:1fr}.dl-service-tab{gap:7px}.dl-tab-icon{width:23px;flex-basis:23px}}
     @media(prefers-reduced-motion:reduce){.dl-panel{animation:none}.dl-service-tab,.dl-gallery-grid img{transition:none}}
+    
+/* CTA KONSULTASI DETAIL LAYANAN */
+.dl-cta {
+  margin: 35px 0 15px;
+  padding: 30px;
+  text-align: center;
+  background: #f1f5f9;
+  border: 1px solid #e1e7ed;
+  border-radius: 12px;
+}
+
+.dl-cta h3 {
+  margin: 0 0 10px;
+  color: #08294b;
+  font-size: 22px;
+}
+
+.dl-cta p {
+  margin: 0 auto;
+  max-width: 600px;
+  color: #5b6875;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.dl-whatsapp-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+  padding: 14px 24px;
+  background: linear-gradient(135deg, #f3b719, #ffc62d);
+  color: #08294b;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: .25s ease;
+}
+
+.dl-whatsapp-cta:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(8,41,75,.15);
+}
+
+@media(max-width:600px) {
+  .dl-cta {
+    padding: 22px 16px;
+  }
+
+  .dl-whatsapp-cta {
+    display: flex;
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
   </style>
 </head>
 <body>
