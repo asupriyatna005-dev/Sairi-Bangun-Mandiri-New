@@ -333,68 +333,100 @@
   <footer class="dl-footer"><div class="dl-container dl-footer-inner"><span>© <span id="dl-year"></span> Sairi Bangun Mandiri. All rights reserved.</span><span><a href="index.html">Beranda SBM</a> · <a href="portfolio.html">Gallery Pekerjaan</a> · <a href="https://www.instagram.com/sairibangunmandiri/" target="_blank" rel="noopener">Instagram</a></span></div></footer>
   <a class="dl-wa-float" href="https://wa.me/628219797436?text=Halo%20Sairi%20Bangun%20Mandiri%2C%20saya%20ingin%20konsultasi." target="_blank" rel="noopener" aria-label="Hubungi SBM melalui WhatsApp">◉</a>
 
-  <script src="script.js"></script>
-  <script>
-    (() => {
-      const tabs = Array.from(document.querySelectorAll('.dl-service-tab'));
-      const panels = Array.from(document.querySelectorAll('.dl-panel'));
-      function activateTab(tab, moveFocus = false) 
-      // Membuka layanan sesuai parameter URL
-const serviceByKey = {
-  membran: 'tab-membran',
-  coating: 'tab-coating',
-  injeksi: 'tab-injeksi',
-  grouting: 'tab-grouting',
-  epoxy: 'tab-epoxy',
-  coring: 'tab-coring'
-};
+ 
+<script src="script.js"></script>
+<script>
+(() => {
+  const tabs = Array.from(document.querySelectorAll('.dl-service-tab'));
+  const panels = Array.from(document.querySelectorAll('.dl-panel'));
 
-const params = new URLSearchParams(window.location.search);
-const requestedService = params.get('layanan');
+  function activateTab(tab, moveFocus = false) {
+    const panelId = tab.getAttribute('aria-controls');
 
-if (requestedService && serviceByKey[requestedService]) {
-  const targetTab = document.getElementById(serviceByKey[requestedService]);
+    tabs.forEach((item) => {
+      const selected = item === tab;
+      item.setAttribute('aria-selected', selected ? 'true' : 'false');
+      item.tabIndex = selected ? 0 : -1;
+    });
 
-  if (targetTab) {
-    activateTab(targetTab);
+    panels.forEach((panel) => {
+      panel.hidden = panel.id !== panelId;
+    });
+
+    if (moveFocus) tab.focus();
   }
-}{
-        const panelId = tab.getAttribute('aria-controls');
-        tabs.forEach((item) => {
-          const selected = item === tab;
-          item.setAttribute('aria-selected', selected ? 'true' : 'false');
-          item.tabIndex = selected ? 0 : -1;
-        });
-        panels.forEach((panel) => {
-          panel.hidden = panel.id !== panelId;
-        });
-        if (moveFocus) tab.focus();
+
+  // Navigasi klik dan keyboard antar layanan
+  tabs.forEach((tab, index) => {
+    tab.addEventListener('click', () => activateTab(tab));
+
+    tab.addEventListener('keydown', (event) => {
+      let nextIndex = index;
+
+      if (event.key === 'ArrowRight' || event.key === 'ArrowDown') {
+        nextIndex = (index + 1) % tabs.length;
+      } else if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') {
+        nextIndex = (index - 1 + tabs.length) % tabs.length;
+      } else if (event.key === 'Home') {
+        nextIndex = 0;
+      } else if (event.key === 'End') {
+        nextIndex = tabs.length - 1;
+      } else {
+        return;
       }
-      tabs.forEach((tab, index) => {
-        tab.addEventListener('click', () => activateTab(tab));
-        tab.addEventListener('keydown', (event) => {
-          let nextIndex = index;
-          if (event.key === 'ArrowRight' || event.key === 'ArrowDown') nextIndex = (index + 1) % tabs.length;
-          else if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') nextIndex = (index - 1 + tabs.length) % tabs.length;
-          else if (event.key === 'Home') nextIndex = 0;
-          else if (event.key === 'End') nextIndex = tabs.length - 1;
-          else return;
-          event.preventDefault();
-          activateTab(tabs[nextIndex], true);
-        });
+
+      event.preventDefault();
+      activateTab(tabs[nextIndex], true);
+    });
+  });
+
+  // Membuka layanan sesuai parameter URL
+  const serviceByKey = {
+    membran: 'tab-membran',
+    coating: 'tab-coating',
+    injeksi: 'tab-injeksi',
+    grouting: 'tab-grouting',
+    epoxy: 'tab-epoxy',
+    coring: 'tab-coring'
+  };
+
+  const params = new URLSearchParams(window.location.search);
+  const requestedService = params.get('layanan');
+
+  if (requestedService && serviceByKey[requestedService]) {
+    const targetTab = document.getElementById(serviceByKey[requestedService]);
+
+    if (targetTab) {
+      activateTab(targetTab);
+    }
+  }
+
+  // Navigasi pembahasan di dalam layanan
+  document.querySelectorAll('.dl-subnav a').forEach((link) => {
+    link.addEventListener('click', (event) => {
+      const target = document.querySelector(link.getAttribute('href'));
+
+      if (!target) return;
+
+      event.preventDefault();
+
+      target.scrollIntoView({
+        behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+        block: 'start'
       });
-      document.querySelectorAll('.dl-subnav a').forEach((link) => {
-        link.addEventListener('click', (event) => {
-          const target = document.querySelector(link.getAttribute('href'));
-          if (!target) return;
-          event.preventDefault();
-          target.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
-          history.replaceState(null, '', link.getAttribute('href'));
-        });
-      });
-      const year = document.getElementById('dl-year');
-      if (year) year.textContent = new Date().getFullYear();
-    })();
-  </script>
+
+      history.replaceState(null, '', link.getAttribute('href'));
+    });
+  });
+
+  // Tahun otomatis
+  const year = document.getElementById('dl-year');
+
+  if (year) {
+    year.textContent = new Date().getFullYear();
+  }
+})();
+</script>
 </body>
 </html>
+
