@@ -236,7 +236,27 @@
     (() => {
       const tabs = Array.from(document.querySelectorAll('.dl-service-tab'));
       const panels = Array.from(document.querySelectorAll('.dl-panel'));
-      function activateTab(tab, moveFocus = false) {
+      function activateTab(tab, moveFocus = false) 
+      // Membuka layanan sesuai parameter URL
+const serviceByKey = {
+  membran: 'tab-membran',
+  coating: 'tab-coating',
+  injeksi: 'tab-injeksi',
+  grouting: 'tab-grouting',
+  epoxy: 'tab-epoxy',
+  coring: 'tab-coring'
+};
+
+const params = new URLSearchParams(window.location.search);
+const requestedService = params.get('layanan');
+
+if (requestedService && serviceByKey[requestedService]) {
+  const targetTab = document.getElementById(serviceByKey[requestedService]);
+
+  if (targetTab) {
+    activateTab(targetTab);
+  }
+}{
         const panelId = tab.getAttribute('aria-controls');
         tabs.forEach((item) => {
           const selected = item === tab;
