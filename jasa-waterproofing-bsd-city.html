@@ -129,14 +129,25 @@
 .bsd-page #layanan-bsd .bsd-card h3{display:block;margin:0 0 8px;padding:0;font-size:19px;line-height:1.4;color:#08294b}
 .bsd-page #layanan-bsd .bsd-service-icon{display:inline;position:static;margin-left:7px;font-size:20px;line-height:1;vertical-align:middle}
 .bsd-page #layanan-bsd .bsd-card p{font-size:12px;line-height:1.65;color:#5b6875;margin:0 0 12px}
-.bsd-page #layanan-bsd .bsd-service-details{border-top:1px solid #e8edf2;padding-top:10px}
-.bsd-page #layanan-bsd .bsd-service-details summary{display:flex;align-items:center;justify-content:space-between;gap:10px;list-style:none;cursor:pointer;color:#a87900;font-size:12px;font-weight:700}
-.bsd-page #layanan-bsd .bsd-service-details summary::-webkit-details-marker{display:none}
-.bsd-page #layanan-bsd .bsd-service-details summary:after{content:"→";font-size:19px;line-height:1;transition:transform .2s ease}
-.bsd-page #layanan-bsd .bsd-service-details[open] summary:after{transform:rotate(90deg)}
-.bsd-page #layanan-bsd .bsd-service-details .bsd-service-full{padding-top:10px}
-.bsd-page #layanan-bsd .bsd-service-details .bsd-service-full p{margin:0;font-size:12px;line-height:1.7;color:#526171}
 @media(max-width:760px){.bsd-page #layanan-bsd .bsd-service-image{height:180px}.bsd-page #layanan-bsd .bsd-service-body{padding:16px}}
+  
+  /* LINK SELURUH KARTU LAYANAN */
+.bsd-page #layanan-bsd .bsd-card {
+  position: relative;
+}
+
+.bsd-page #layanan-bsd .bsd-card-link {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: block;
+  border-radius: inherit;
+}
+
+.bsd-page #layanan-bsd .bsd-card-link:focus-visible {
+  outline: 3px solid #f3b719;
+  outline-offset: 4px;
+}
 
 
 /* GALLERY PROMO BSD CITY */
