@@ -161,6 +161,88 @@
     box-sizing: border-box;
   }
 }
+    
+/* BREADCRUMB DAN NAVIGASI WEBSITE UTAMA */
+.dl-breadcrumb-bar {
+  background: #f1f5f9;
+  border-bottom: 1px solid #dfe7ef;
+}
+
+.dl-breadcrumb-inner {
+  width: min(1180px, calc(100% - 40px));
+  min-height: 58px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.dl-breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 12px;
+  color: #718096;
+}
+
+.dl-breadcrumb a {
+  color: #0d3a63;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.dl-breadcrumb a:hover {
+  color: #c18c00;
+}
+
+.dl-breadcrumb .current {
+  color: #08294b;
+  font-weight: 800;
+}
+
+.dl-home-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 7px;
+  background: #08294b;
+  color: #fff;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: .25s ease;
+}
+
+.dl-home-button:hover {
+  background: #0d3a63;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 14px rgba(8,41,75,.15);
+}
+
+@media(max-width:600px) {
+  .dl-breadcrumb-inner {
+    width: calc(100% - 30px);
+    padding: 12px 0;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .dl-breadcrumb {
+    font-size: 11px;
+    gap: 6px;
+  }
+
+  .dl-home-button {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
 
   </style>
 </head>
@@ -182,9 +264,43 @@
         <a class="btn btn-gold btn-small" href="https://wa.me/628219797436?text=Halo%20Sairi%20Bangun%20Mandiri%2C%20saya%20ingin%20konsultasi." target="_blank" rel="noopener">WhatsApp SBM</a>
       </nav>
     </div>
+
   </header>
 
+  <!-- BREADCRUMB DAN TOMBOL WEBSITE UTAMA -->
+  <div class="dl-breadcrumb-bar">
+    <div class="dl-breadcrumb-inner">
+
+      <nav class="dl-breadcrumb" aria-label="Breadcrumb">
+        <a href="https://jasaperbaikandakbocor.com/">
+          Beranda SBM
+        </a>
+
+        <span>›</span>
+
+        <span id="dl-breadcrumb-parent">
+          Detail Layanan
+        </span>
+
+        <span>›</span>
+
+        <span class="current" id="dl-breadcrumb-service">
+          Membran Bakar
+        </span>
+      </nav>
+
+      <a
+        class="dl-home-button"
+        href="https://jasaperbaikandakbocor.com/"
+      >
+        ⌂ Website Utama SBM →
+      </a>
+
+    </div>
+  </div>
+
   <main>
+
     <section class="dl-hero">
       <div class="dl-hero-inner">
         <p class="dl-kicker">DETAIL LAYANAN SAIRI BANGUN MANDIRI</p>
@@ -399,53 +515,200 @@
   <a class="dl-wa-float" href="https://wa.me/628219797436?text=Halo%20Sairi%20Bangun%20Mandiri%2C%20saya%20ingin%20konsultasi." target="_blank" rel="noopener" aria-label="Hubungi SBM melalui WhatsApp">◉</a>
 
  
+
 <script src="script.js"></script>
+
 <script>
 (() => {
-  const tabs = Array.from(document.querySelectorAll('.dl-service-tab'));
-  const panels = Array.from(document.querySelectorAll('.dl-panel'));
+  'use strict';
+
+  // ==========================================
+  // 1. MENGAMBIL ELEMEN TAB DAN PANEL
+  // ==========================================
+
+  const tabs = Array.from(
+    document.querySelectorAll('.dl-service-tab')
+  );
+
+  const panels = Array.from(
+    document.querySelectorAll('.dl-panel')
+  );
+
+  // ==========================================
+  // 2. PENGATURAN BREADCRUMB
+  // ==========================================
+
+  const breadcrumbParent = document.getElementById(
+    'dl-breadcrumb-parent'
+  );
+
+  const breadcrumbService = document.getElementById(
+    'dl-breadcrumb-service'
+  );
+
+  const serviceNames = {
+    'tab-membran': 'Membran Bakar',
+    'tab-coating': 'Waterproofing Coating',
+    'tab-injeksi': 'Injeksi Beton',
+    'tab-grouting': 'Grouting System',
+    'tab-epoxy': 'Epoxy Lantai',
+    'tab-coring': 'Coring Beton'
+  };
+
+  // Menentukan asal halaman pengunjung
+  function setBreadcrumbParent() {
+    if (!breadcrumbParent) return;
+
+    let parentName = 'Detail Layanan';
+    let parentLink = '';
+
+    try {
+      const referrer = document.referrer;
+
+      if (referrer) {
+        const previousPage = new URL(referrer);
+
+        // Pastikan pengunjung berasal dari domain yang sama
+        if (previousPage.origin === window.location.origin) {
+
+          // Pengunjung berasal dari halaman BSD City
+          if (
+            previousPage.pathname.includes(
+              'jasa-waterproofing-bsd-city'
+            )
+          ) {
+            parentName = 'BSD City';
+            parentLink = 'jasa-waterproofing-bsd-city.html';
+          }
+
+          // Pengunjung berasal dari website utama SBM
+          else if (
+            previousPage.pathname === '/' ||
+            previousPage.pathname.endsWith('/index.html')
+          ) {
+            parentName = 'Layanan';
+            parentLink = 'index.html#layanan';
+          }
+        }
+      }
+    } catch (error) {
+      console.warn('Tidak dapat membaca asal halaman.');
+    }
+
+    // Menampilkan breadcrumb parent
+    if (parentLink) {
+      const link = document.createElement('a');
+
+      link.href = parentLink;
+      link.textContent = parentName;
+
+      breadcrumbParent.replaceChildren(link);
+    } else {
+      breadcrumbParent.textContent = parentName;
+    }
+  }
+
+  // Mengubah nama layanan pada breadcrumb
+  function updateBreadcrumb(tab) {
+    if (!breadcrumbService || !tab) return;
+
+    const serviceName = serviceNames[tab.id];
+
+    if (serviceName) {
+      breadcrumbService.textContent = serviceName;
+    }
+  }
+
+  // Jalankan pengaturan asal halaman satu kali
+  setBreadcrumbParent();
+
+  // ==========================================
+  // 3. FUNGSI AKTIVASI TAB
+  // ==========================================
 
   function activateTab(tab, moveFocus = false) {
+    if (!tab) return;
+
     const panelId = tab.getAttribute('aria-controls');
 
+    // Mengatur status tab aktif
     tabs.forEach((item) => {
       const selected = item === tab;
-      item.setAttribute('aria-selected', selected ? 'true' : 'false');
+
+      item.setAttribute(
+        'aria-selected',
+        selected ? 'true' : 'false'
+      );
+
       item.tabIndex = selected ? 0 : -1;
     });
 
+    // Menampilkan panel layanan yang dipilih
     panels.forEach((panel) => {
       panel.hidden = panel.id !== panelId;
     });
 
-    if (moveFocus) tab.focus();
+    // Memindahkan fokus jika navigasi menggunakan keyboard
+    if (moveFocus) {
+      tab.focus();
+    }
+
+    // Memperbarui nama layanan pada breadcrumb
+    updateBreadcrumb(tab);
   }
 
-  // Navigasi klik dan keyboard antar layanan
-  tabs.forEach((tab, index) => {
-    tab.addEventListener('click', () => activateTab(tab));
+  // ==========================================
+  // 4. NAVIGASI KLIK DAN KEYBOARD
+  // ==========================================
 
+  tabs.forEach((tab, index) => {
+
+    // Navigasi menggunakan klik
+    tab.addEventListener('click', () => {
+      activateTab(tab);
+    });
+
+    // Navigasi menggunakan keyboard
     tab.addEventListener('keydown', (event) => {
       let nextIndex = index;
 
-      if (event.key === 'ArrowRight' || event.key === 'ArrowDown') {
+      if (
+        event.key === 'ArrowRight' ||
+        event.key === 'ArrowDown'
+      ) {
         nextIndex = (index + 1) % tabs.length;
-      } else if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') {
+      }
+
+      else if (
+        event.key === 'ArrowLeft' ||
+        event.key === 'ArrowUp'
+      ) {
         nextIndex = (index - 1 + tabs.length) % tabs.length;
-      } else if (event.key === 'Home') {
+      }
+
+      else if (event.key === 'Home') {
         nextIndex = 0;
-      } else if (event.key === 'End') {
+      }
+
+      else if (event.key === 'End') {
         nextIndex = tabs.length - 1;
-      } else {
+      }
+
+      else {
         return;
       }
 
       event.preventDefault();
+
       activateTab(tabs[nextIndex], true);
     });
+
   });
 
-  // Membuka layanan sesuai parameter URL
+  // ==========================================
+  // 5. MEMBUKA LAYANAN BERDASARKAN URL
+  // ==========================================
+
   const serviceByKey = {
     membran: 'tab-membran',
     coating: 'tab-coating',
@@ -455,43 +718,82 @@
     coring: 'tab-coring'
   };
 
-  const params = new URLSearchParams(window.location.search);
+  const params = new URLSearchParams(
+    window.location.search
+  );
+
   const requestedService = params.get('layanan');
 
-  if (requestedService && serviceByKey[requestedService]) {
-    const targetTab = document.getElementById(serviceByKey[requestedService]);
+  if (
+    requestedService &&
+    serviceByKey[requestedService]
+  ) {
+    const targetTab = document.getElementById(
+      serviceByKey[requestedService]
+    );
 
     if (targetTab) {
       activateTab(targetTab);
     }
+  } else {
+    // Jika tidak ada parameter URL, gunakan tab yang aktif
+    const activeTab = tabs.find((tab) => {
+      return tab.getAttribute('aria-selected') === 'true';
+    }) || tabs[0];
+
+    if (activeTab) {
+      activateTab(activeTab);
+    }
   }
 
-  // Navigasi pembahasan di dalam layanan
+  // ==========================================
+  // 6. NAVIGASI PEMBAHASAN DALAM LAYANAN
+  // ==========================================
+
   document.querySelectorAll('.dl-subnav a').forEach((link) => {
+
     link.addEventListener('click', (event) => {
-      const target = document.querySelector(link.getAttribute('href'));
+      const targetId = link.getAttribute('href');
+
+      const target = document.querySelector(targetId);
 
       if (!target) return;
 
       event.preventDefault();
 
+      const reduceMotion = window.matchMedia(
+        '(prefers-reduced-motion: reduce)'
+      ).matches;
+
       target.scrollIntoView({
-        behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+        behavior: reduceMotion ? 'auto' : 'smooth',
         block: 'start'
       });
 
-      history.replaceState(null, '', link.getAttribute('href'));
+      history.replaceState(
+        null,
+        '',
+        targetId
+      );
     });
+
   });
 
-  // Tahun otomatis
+  // ==========================================
+  // 7. TAHUN OTOMATIS PADA FOOTER
+  // ==========================================
+
   const year = document.getElementById('dl-year');
 
   if (year) {
     year.textContent = new Date().getFullYear();
   }
+
 })();
 </script>
+</body>
+</html>
+
 </body>
 </html>
 
