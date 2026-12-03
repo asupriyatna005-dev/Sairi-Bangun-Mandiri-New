@@ -694,58 +694,66 @@
     'tab-coring': 'Coring Beton'
   };
 
-  // Menentukan asal halaman pengunjung
-  function setBreadcrumbParent() {
-    if (!breadcrumbParent) return;
 
-    let parentName = 'Detail Layanan';
-    let parentLink = '';
+// Menentukan asal halaman pengunjung
+function setBreadcrumbParent() {
+  if (!breadcrumbParent) return;
 
-    try {
-      const referrer = document.referrer;
+  let parentName = 'Detail Layanan';
+  let parentLink = '';
 
-      if (referrer) {
-        const previousPage = new URL(referrer);
+  try {
+    const referrer = document.referrer;
 
-        // Pastikan pengunjung berasal dari domain yang sama
-        if (previousPage.origin === window.location.origin) {
+    if (referrer) {
+      const previousPage = new URL(referrer);
 
-          // Pengunjung berasal dari halaman BSD City
-          if (
-            previousPage.pathname.includes(
-              'jasa-waterproofing-bsd-city'
-            )
-          ) {
-            parentName = 'BSD City';
-            parentLink = 'jasa-waterproofing-bsd-city.html';
-          }
+      const previousHost = previousPage.hostname
+        .replace(/^www\./, '');
 
-          // Pengunjung berasal dari website utama SBM
-          else if (
-            previousPage.pathname === '/' ||
-            previousPage.pathname.endsWith('/index.html')
-          ) {
-            parentName = 'Layanan';
-            parentLink = 'index.html#layanan';
-          }
+      const currentHost = window.location.hostname
+        .replace(/^www\./, '');
+
+      // Pastikan berasal dari domain SBM yang sama
+      if (previousHost === currentHost) {
+
+        // Pengunjung berasal dari halaman BSD City
+        if (
+          previousPage.pathname.includes(
+            'jasa-waterproofing-bsd-city'
+          )
+        ) {
+          parentName = 'BSD City';
+          parentLink = 'jasa-waterproofing-bsd-city.html';
+        }
+
+        // Pengunjung berasal dari website utama SBM
+        else if (
+          previousPage.pathname === '/' ||
+          previousPage.pathname.endsWith('/index.html') ||
+          previousPage.pathname.endsWith('/')
+        ) {
+          parentName = 'Layanan';
+          parentLink = 'index.html#layanan';
         }
       }
-    } catch (error) {
-      console.warn('Tidak dapat membaca asal halaman.');
     }
-
-    // Menampilkan breadcrumb parent
-    if (parentLink) {
-      const link = document.createElement('a');
-
-      link.href = parentLink;
-      link.textContent = parentName;
-
-      breadcrumbParent.replaceChildren(link);
-    } else {
-      breadcrumbParent.textContent = parentName;
-    }
+  } catch (error) {
+    console.warn('Tidak dapat membaca asal halaman.');
   }
+
+  // Menampilkan breadcrumb parent
+  if (parentLink) {
+    const link = document.createElement('a');
+
+    link.href = parentLink;
+    link.textContent = parentName;
+
+    breadcrumbParent.replaceChildren(link);
+  } else {
+    breadcrumbParent.textContent = parentName;
+  }
+}
 
   // Mengubah nama layanan pada breadcrumb
   function updateBreadcrumb(tab) {
