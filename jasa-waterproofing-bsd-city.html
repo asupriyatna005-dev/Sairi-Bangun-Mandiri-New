@@ -238,6 +238,201 @@
   outline-offset: 4px;
 }
 
+/* =========================
+   FOOTER BARU
+========================= */
+
+.footer {
+  background:
+    radial-gradient(circle at 85% 0%, rgba(243,183,25,.07), transparent 25%),
+    linear-gradient(135deg,#061827,#071a2b);
+  color:#b8c5d0;
+  padding-top:0;
+}
+
+.footer-main {
+  display:grid;
+  grid-template-columns:1.5fr 1fr 1.2fr 1.3fr;
+  gap:50px;
+  padding:65px 0 50px;
+}
+
+.footer-brand img {
+  width:150px;
+  height:auto;
+  display:block;
+  margin-bottom:20px;
+  border-radius:4px;
+}
+
+.footer-brand p {
+  max-width:350px;
+  margin:0;
+  color:#c7d3de;
+  font-size:13px;
+  line-height:1.8;
+}
+
+.footer-column {
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+}
+
+.footer-column h3 {
+  margin:0 0 18px;
+  color:#fff;
+  font-size:14px;
+}
+
+.footer-column a,
+.footer-column p {
+  margin:0 0 11px;
+  color:#b8c5d0;
+  font-size:12px;
+  line-height:1.7;
+  text-decoration:none;
+}
+
+.footer-column a:hover {
+  color:var(--gold);
+}
+
+.footer-instagram {
+  display:flex !important;
+  align-items:center;
+  gap:9px;
+}
+
+.instagram-icon {
+  width:26px;
+  height:26px;
+  border:2px solid currentColor;
+  border-radius:7px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  font-size:15px;
+}
+
+.footer-bottom {
+  border-top:1px solid rgba(243,183,25,.18);
+  padding:17px 0;
+}
+
+.footer-bottom-inner {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.footer-bottom-inner > span {
+  color:#8fa0b2;
+  font-size:11px;
+}
+
+.footer-social {
+  display:flex;
+  gap:10px;
+}
+.footer-social a {
+  color:#fff;
+  border:0;
+  border-radius:7px;
+  padding:8px 14px;
+  font-size:11px;
+  font-weight:700;
+  text-decoration:none;
+}
+
+.footer-social a:first-child {
+  background:#25D366;
+}
+
+.footer-social a:last-child {
+  background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af,#515bd4);
+}
+
+.footer-social a:first-child:hover,
+.footer-social a:last-child:hover {
+  color:#fff;
+  transform:translateY(-2px);
+}
+
+.footer .seo-keywords {
+  max-width:1180px;
+  margin:0 auto;
+  padding:20px 20px 24px;
+  color:#718294;
+  font-size:10px;
+  line-height:1.8;
+  text-align:center;
+}
+
+
+/* =========================
+   FOOTER RESPONSIVE
+========================= */
+
+@media(max-width:900px) {
+
+  .footer-main {
+    grid-template-columns:1fr 1fr;
+    gap:35px 30px;
+    padding:50px 0 40px;
+  }
+
+  .footer-brand {
+    grid-column:1 / -1;
+  }
+
+  .footer-brand p {
+    max-width:600px;
+  }
+
+  .footer-bottom-inner {
+    flex-direction:column;
+    justify-content:center;
+    text-align:center;
+    padding:5px 0;
+  }
+
+}
+
+@media(max-width:520px) {
+
+  .footer-main {
+    grid-template-columns:1fr;
+    gap:30px;
+    padding:42px 0 35px;
+  }
+
+  .footer-brand {
+    grid-column:auto;
+  }
+
+  .footer-brand img {
+    width:175px;
+  }
+
+  .footer-bottom-inner {
+    gap:12px;
+  }
+
+  .footer-social {
+    justify-content:center;
+    flex-wrap:wrap;
+  }
+
+  .footer .seo-keywords {
+    padding-left:0;
+    padding-right:0;
+    text-align:left;
+    font-size:9px;
+  }
+  }
+  
 </style>
 
 <script type="application/ld+json">
@@ -687,6 +882,107 @@ document.addEventListener("DOMContentLoaded", function () {
     <path d="M16 .5C7.45.5.5 7.45.5 16c0 2.73.72 5.4 2.08 7.76L.5 31.5l7.98-2.03A15.4 15.4 0 0 0 16 31.5c8.55 0 15.5-6.95 15.5-15.5S24.55.5 16 .5zm0 28.3c-2.37 0-4.7-.64-6.72-1.85l-.48-.28-4.73 1.2 1.23-4.6-.31-.5A12.75 12.75 0 1 1 16 28.8zm7-9.55c-.38-.19-2.23-1.1-2.57-1.22-.35-.13-.6-.19-.85.19-.25.37-.97 1.22-1.19 1.47-.22.25-.44.28-.82.09-.38-.19-1.6-.59-3.05-1.89-1.13-1.01-1.9-2.25-2.12-2.63-.22-.37-.02-.58.17-.77.17-.17.38-.44.57-.66.19-.22.25-.38.38-.63.13-.25.07-.47-.03-.66-.1-.19-.85-2.05-1.16-2.8-.3-.73-.61-.63-.85-.64h-.72c-.25 0-.66.09-1 .47-.35.38-1.32 1.29-1.32 3.14s1.35 3.64 1.54 3.89c.19.25 2.65 4.05 6.43 5.68.9.39 1.6.62 2.15.79.9.29 1.72.25 2.37.15.72-.11 2.23-.91 2.54-1.79.32-.88.32-1.63.22-1.79-.1-.16-.35-.25-.72-.44z"/>
   </svg>
 </a>
+```html
+<!-- FOOTER -->
+<footer class="footer">
 
+  <div class="container footer-main">
+
+    <!-- KOLOM 1: BRAND -->
+    <div class="footer-brand">
+      <img src="assets/images/logo-footer.jpg" alt="Sairi Bangun Mandiri">
+
+      <p>
+        Sairi Bangun Mandiri melayani jasa waterproofing BSD City,
+        perbaikan dak bocor, membran bakar, injeksi beton, dan
+        berbagai solusi perlindungan bangunan dengan tenaga berpengalaman.
+      </p>
+    </div>
+
+    <!-- KOLOM 2: NAVIGASI -->
+    <div class="footer-column">
+      <h3>Navigasi</h3>
+
+      <a href="https://jasaperbaikandakbocor.com/">Beranda</a>
+      <a href="#layanan">Layanan</a>
+      <a href="portfolio.html">Gallery Pekerjaan</a>
+      <a href="#tentang">Tentang Kami</a>
+      <a href="#faq">FAQ</a>
+      <a href="#kontak">Kontak</a>
+    </div>
+
+    <!-- KOLOM 3: LAYANAN -->
+    <div class="footer-column">
+      <h3>Layanan Kami</h3>
+
+      <a href="detail-layanan.html?layanan=membran">Membran Bakar</a>
+      <a href="detail-layanan.html?layanan=coating">Waterproofing Coating</a>
+      <a href="detail-layanan.html?layanan=injeksi">Injeksi Beton</a>
+      <a href="detail-layanan.html?layanan=grouting">Grouting System</a>
+      <a href="detail-layanan.html?layanan=epoxy">Epoxy Lantai</a>
+      <a href="detail-layanan.html?layanan=coring">Coring Beton</a>
+      <a href="#kontak">Garansi Pekerjaan 1–5 Tahun</a>
+    </div>
+
+    <!-- KOLOM 4: KONTAK -->
+    <div class="footer-column footer-contact">
+      <h3>Kontak Kami</h3>
+
+      <p>
+        📍 Jalan H. Mida No. 113,
+        Kelurahan Serua, Kecamatan Bojongsari,
+        Kota Depok, Jawa Barat 16517
+      </p>
+
+      <a href="https://wa.me/628219797436" target="_blank" rel="noopener">
+        ☎ 0821 9797 436
+      </a>
+
+      <a href="https://www.instagram.com/sairibangunmandiri/"
+         target="_blank" rel="noopener" class="footer-instagram">
+        <span class="instagram-icon">◎</span>
+        Instagram
+      </a>
+    </div>
+
+  </div>
+
+  <!-- BOTTOM FOOTER -->
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+
+      <span>
+        © <span id="year"></span> Sairi Bangun Mandiri. All rights reserved.
+      </span>
+
+      <div class="footer-social">
+        <a href="https://wa.me/628219797436"
+           target="_blank" rel="noopener" aria-label="WhatsApp">
+          WhatsApp
+        </a>
+
+        <a href="https://www.instagram.com/sairibangunmandiri/"
+           target="_blank" rel="noopener" aria-label="Instagram Sairi Bangun Mandiri">
+          Instagram
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- SEO TEXT -->
+  <div class="container">
+    <p class="seo-keywords">
+      Sairi Bangun Mandiri melayani jasa waterproofing BSD City,
+      jasa perbaikan dak bocor BSD, ahli waterproofing BSD,
+      membran bakar BSD City, waterproofing Serpong,
+      injeksi beton, grouting system, waterproofing coating,
+      perbaikan dinding rembes, kolam renang bocor,
+      kamar mandi bocor, dan perbaikan kolam ikan bocor.
+    </p>
+  </div>
+
+</footer>
+```
 </body>
 </html>
