@@ -302,6 +302,49 @@
   }
 }
 
+/* NAVIGASI WEBSITE */
+.dl-navigation-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.dl-bsd-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 18px;
+  border-radius: 8px;
+  background: #f3b719;
+  color: #08294b;
+  font-weight: 700;
+  text-decoration: none;
+  transition: .25s ease;
+}
+
+.dl-bsd-button:hover {
+  background: #ffc62d;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  .dl-breadcrumb-inner {
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .dl-navigation-buttons {
+    width: 100%;
+  }
+
+  .dl-navigation-buttons a {
+    flex: 1;
+    text-align: center;
+  }
+}
+
+    
   </style>
 </head>
 <body>
