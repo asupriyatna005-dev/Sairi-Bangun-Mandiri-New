@@ -749,6 +749,7 @@
   text-align:center;
 }
 
+
 /* =========================
    RESPONSIVE
 ========================= */
@@ -756,26 +757,32 @@
   .pamulang-trust-grid {
     grid-template-columns:repeat(2,minmax(0,1fr));
   }
+
   .pamulang-footer-main {
     grid-template-columns:1fr 1fr;
     gap:35px 30px;
     padding:50px 0 40px;
   }
+
   .pamulang-footer-brand {
     grid-column:1/-1;
   }
 }
+
 @media(max-width:800px) {
   .pamulang-header-inner {
     min-height:62px;
   }
+
   .pamulang-logo {
     width:145px;
   }
+
   .pamulang-menu-toggle {
     display:block;
     margin-left:auto;
   }
+
   .pamulang-nav {
     display:none;
     position:absolute;
@@ -792,22 +799,27 @@
     flex-direction:column;
     gap:0;
   }
+
   .pamulang-nav.is-open {
     display:flex;
   }
+
   .pamulang-nav>a:not(.pamulang-nav-wa) {
     padding:13px 4px;
     border-bottom:1px solid #dce5ee;
   }
+
   .pamulang-dropdown {
     width:100%;
   }
+
   .pamulang-dropdown-toggle {
     width:100%;
     justify-content:space-between;
     padding:13px 4px;
     border-bottom:1px solid #dce5ee;
   }
+
   .pamulang-dropdown-menu {
     display:none;
     position:static;
@@ -820,114 +832,141 @@
     border-radius:0;
     box-shadow:none;
   }
+
   .pamulang-dropdown.active .pamulang-dropdown-menu {
     display:block;
   }
+
   .pamulang-dropdown-menu a {
     padding:11px 12px;
   }
+
   .pamulang-nav .pamulang-nav-wa {
     justify-content:center;
     margin-top:13px;
     text-align:center;
   }
 }
+
 @media(max-width:760px) {
   .pamulang-hero {
     min-height:570px;
     padding:60px 0 50px;
     background-image:
-  linear-gradient(90deg,rgba(4,28,53,.45),rgba(4,28,53,.28)),
-  url('/assets/images/hero-pamulang.webp');
+      linear-gradient(90deg,rgba(4,28,53,.45),rgba(4,28,53,.28)),
+      url('/assets/images/hero-pamulang.webp');
     background-size:cover;
     background-position:center;
     background-repeat:no-repeat;
   }
-}
+
   .pamulang-hero h1 {
     font-size:39px;
   }
+
   .pamulang-hero-content>p:not(.pamulang-eyebrow):not(.pamulang-hero-subtitle) {
     font-size:15px;
   }
+
   .pamulang-section {
     padding:42px 0;
   }
+
   .pamulang-grid {
     grid-template-columns:1fr;
   }
+
   .pamulang-service-image {
     height:180px;
   }
+
   .pamulang-trust {
     padding:20px 0;
   }
+
   .pamulang-trust-item {
     gap:9px;
     padding:9px 2px;
   }
+
   .pamulang-trust-icon {
     flex-basis:35px;
     width:35px;
     height:35px;
     font-size:17px;
   }
+
   .pamulang-trust-item strong {
     font-size:13px;
   }
+
   .pamulang-trust-item p {
     font-size:11px;
   }
+
   .pamulang-area-list {
     grid-template-columns:1fr;
   }
 }
+
 @media(max-width:520px) {
   .pamulang-footer-main {
     grid-template-columns:1fr;
     gap:30px;
     padding:42px 0 35px;
   }
+
   .pamulang-footer-brand {
     grid-column:auto;
   }
+
   .pamulang-footer-brand img {
     width:175px;
   }
+
   .pamulang-footer-bottom-inner {
     flex-direction:column;
     justify-content:center;
     text-align:center;
   }
+
   .pamulang-footer-social {
     justify-content:center;
     flex-wrap:wrap;
   }
+
   .pamulang-gallery-promo {
     padding:25px 12px 17px;
   }
+
   .pamulang-gallery-preview img {
     height:75px;
     border-width:4px;
   }
+
   .pamulang-gallery-preview img:nth-child(2) {
     height:88px;
   }
+
   .pamulang-gallery-button {
     gap:9px;
     padding:12px 17px;
   }
+
   .pamulang-gallery-text {
     font-size:13px;
   }
+
   .pamulang-gallery-arrow {
     width:30px;
     height:30px;
     font-size:21px;
   }
+
   .pamulang-gallery-caption {
     font-size:11px;
   }
+
   .pamulang-seo-text {
     padding-left:0;
     padding-right:0;
@@ -935,6 +974,7 @@
     font-size:9px;
   }
 }
+
 @media(prefers-reduced-motion:reduce) {
   .pamulang-wa-float,
   .pamulang-gallery-button {
@@ -942,6 +982,7 @@
     transition:none;
   }
 }
+
 </style>
 
 <script type="application/ld+json">
