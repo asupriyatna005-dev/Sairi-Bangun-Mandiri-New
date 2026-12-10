@@ -1566,35 +1566,59 @@
 
 </footer>
 
+
 <script>
 document.addEventListener("DOMContentLoaded", function () {
   const menuToggle = document.querySelector(".pamulang-menu-toggle");
   const nav = document.querySelector(".pamulang-nav");
   const dropdown = document.querySelector(".pamulang-dropdown");
   const dropdownToggle = document.querySelector(".pamulang-dropdown-toggle");
+  const year = document.getElementById("pamulang-year");
 
-  menuToggle.addEventListener("click", function () {
-    const open = nav.classList.toggle("is-open");
-    menuToggle.setAttribute("aria-expanded", open ? "true" : "false");
-  });
-
-  dropdownToggle.addEventListener("click", function () {
-    const open = dropdown.classList.toggle("active");
-    dropdownToggle.setAttribute("aria-expanded", open ? "true" : "false");
-  });
-
-  nav.querySelectorAll("a").forEach(function (link) {
-    link.addEventListener("click", function () {
-      nav.classList.remove("is-open");
-      dropdown.classList.remove("active");
-      menuToggle.setAttribute("aria-expanded", "false");
-      dropdownToggle.setAttribute("aria-expanded", "false");
+  // MENU HAMBURGER
+  if (menuToggle && nav) {
+    menuToggle.addEventListener("click", function () {
+      const open = nav.classList.toggle("is-open");
+      menuToggle.setAttribute("aria-expanded", open ? "true" : "false");
     });
-  });
+  }
 
-  document.getElementById("pamulang-year").textContent = new Date().getFullYear();
+  // DROPDOWN NAVIGASI
+  if (dropdownToggle && dropdown) {
+    dropdownToggle.addEventListener("click", function () {
+      const open = dropdown.classList.toggle("active");
+      dropdownToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  }
+
+  // TUTUP MENU SETELAH LINK DIKLIK
+  if (nav) {
+    nav.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        nav.classList.remove("is-open");
+
+        if (dropdown) {
+          dropdown.classList.remove("active");
+        }
+
+        if (menuToggle) {
+          menuToggle.setAttribute("aria-expanded", "false");
+        }
+
+        if (dropdownToggle) {
+          dropdownToggle.setAttribute("aria-expanded", "false");
+        }
+      });
+    });
+  }
+
+  // TAHUN OTOMATIS
+  if (year) {
+    year.textContent = new Date().getFullYear();
+  }
 });
 </script>
+
 
 </body>
 </html>
