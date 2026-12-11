@@ -308,5 +308,49 @@ document.getElementById('consultForm').addEventListener('submit',e=>{e.preventDe
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Sairi Bangun Mandiri","url":"https://jasaperbaikandakbocor.com/jasa-waterproofing-depok.html","telephone":"+628219797436","foundingDate":"2010","address":{"@type":"PostalAddress","streetAddress":"Jalan H. Mida No. 113, Kelurahan Serua","addressLocality":"Depok","addressRegion":"Jawa Barat","postalCode":"16517","addressCountry":"ID"},"areaServed":[{"@type":"City","name":"Depok"}],"priceRange":"$$"}
+
+(function() {
+  const slider = document.getElementById("heroSlider");
+  if (!slider) return;
+
+  const slides = [...slider.querySelectorAll(".hero-slide")];
+  const dots = [...slider.querySelectorAll(".hero-slider-dots button")];
+
+  let current = 0;
+  let timer;
+
+  function showSlide(index) {
+    current = (index + slides.length) % slides.length;
+
+    slides.forEach((slide, i) => {
+      slide.classList.toggle("active", i === current);
+    });
+
+    dots.forEach((dot, i) => {
+      dot.classList.toggle("active", i === current);
+    });
+  }
+
+  function startSlider() {
+    clearInterval(timer);
+    timer = setInterval(() => {
+      showSlide(current + 1);
+    }, 5000);
+  }
+
+  dots.forEach((dot, i) => {
+    dot.addEventListener("click", () => {
+      showSlide(i);
+      startSlider();
+    });
+  });
+
+  slider.addEventListener("mouseenter", () => clearInterval(timer));
+  slider.addEventListener("mouseleave", startSlider);
+
+  showSlide(0);
+  startSlider();
+})();
+
 </script>
 </body></html>
