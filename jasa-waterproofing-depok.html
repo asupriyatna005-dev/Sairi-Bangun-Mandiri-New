@@ -28,6 +28,127 @@ h1{font-size:clamp(38px,5vw,60px);line-height:1.08;letter-spacing:-2px;color:var
 .lead{font-size:16px;line-height:1.85;color:#526b80}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}
 .hero-photo{height:390px;border-radius:26px;background:linear-gradient(135deg,#d5e8f7,#f8fbff);box-shadow:0 22px 50px #123c5c25;overflow:hidden;position:relative}
 .hero-photo img{width:100%;height:100%;object-fit:cover}.photo-note{position:absolute;left:14px;bottom:14px;background:white;border-radius:14px;padding:14px 18px;box-shadow:0 8px 25px #0002;color:var(--navy)}.photo-note b{display:block;font-size:22px}
+  
+.hero-photo {
+  height: 390px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 26px;
+  background: #dceaf5;
+  box-shadow: 0 22px 50px #123c5c25;
+}
+
+.hero-slide {
+  position: absolute;
+  inset: 0;
+  display: block;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  color: white;
+  transition: opacity .8s ease;
+}
+
+.hero-slide.active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  z-index: 1;
+}
+
+.hero-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-caption {
+  position: absolute;
+  z-index: 2;
+  left: 22px;
+  right: 22px;
+  bottom: 25px;
+  color: white;
+}
+
+.hero-caption small {
+  display: inline-block;
+  padding: 6px 10px;
+  margin-bottom: 8px;
+  border-radius: 20px;
+  background: #f3b719;
+  color: #08294b;
+  font-size: 10px;
+  font-weight: 900;
+}
+
+.hero-caption strong {
+  display: block;
+  font-size: 28px;
+  margin-bottom: 6px;
+}
+
+.hero-caption span {
+  display: block;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.hero-slide::after {
+  content: "";
+  position: absolute;
+  inset: 35% 0 0;
+  background: linear-gradient(transparent, #031424e8);
+}
+
+.hero-slider-dots {
+  position: absolute;
+  z-index: 5;
+  top: 16px;
+  right: 16px;
+  display: flex;
+  gap: 7px;
+  padding: 9px;
+  border-radius: 30px;
+  background: #061b2dcc;
+}
+
+.hero-slider-dots button {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border: 0;
+  border-radius: 20px;
+  background: #fff9;
+  cursor: pointer;
+}
+
+.hero-slider-dots button.active {
+  width: 24px;
+  background: #f3b719;
+}
+
+.hero-slider-hint {
+  position: absolute;
+  z-index: 5;
+  top: 17px;
+  left: 17px;
+  padding: 7px 10px;
+  border-radius: 20px;
+  background: white;
+  color: #08294b;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+@media(max-width:760px) {
+  .hero-photo { height: 310px; }
+  .hero-caption strong { font-size: 23px; }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .hero-slide { transition: none; }
+}
 .trust{background:var(--navy);color:white;padding:22px 0}.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.trust-item{padding:8px 12px;border-right:1px solid #ffffff30}.trust-item:last-child{border:0}.trust-item b{display:block;color:#ffd45c;margin-bottom:5px}.trust-item small{color:#dce8f2;line-height:1.5}
 .heading{text-align:center;max-width:790px;margin:0 auto 35px}.heading h2,.intro h2{font-size:clamp(27px,3.5vw,40px);line-height:1.2;color:var(--navy);margin:8px 0 14px}.heading p,.intro p{color:var(--muted);line-height:1.8}
 .intro{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:start}
@@ -62,8 +183,76 @@ footer{background:#061b2d;color:#b8c8d7;padding:45px 0 18px}.footer-grid{display
 <p class="lead">Solusi kebocoran dan perlindungan bangunan untuk rumah, gedung, ruko, area komersial, hingga fasilitas industri. Metode pengerjaan disesuaikan dengan kondisi bangunan.</p>
 <div class="actions"><a class="btn" href="#konsultasi">Konsultasi Gratis ↗</a><a class="btn outline" href="#galeri">Lihat Hasil Pekerjaan</a></div>
 <p class="lead">✓ Konsultasi dan survei lokasi gratis sesuai kebutuhan proyek.</p></div>
-<div class="hero-photo"><img src="/assets/images/membran_bakar.jpg" alt="Pekerjaan pemasangan membran bakar waterproofing"><div class="photo-note"><b>Sejak 2010</b><small>Berpengalaman menangani waterproofing dan perbaikan kebocoran.</small></div></div>
-</div></section>
+
+<div class="hero-photo" id="heroSlider" aria-label="Galeri layanan SBM">
+
+  <a class="hero-slide active" href="/detail-layanan.html?layanan=membran">
+    <img src="/assets/images/membran_bakar.jpg" alt="Membran Bakar">
+    <span class="hero-caption">
+      <small>LAYANAN SBM · 01</small>
+      <strong>Membran Bakar</strong>
+      <span>Perlindungan dak dan atap bangunan.</span>
+    </span>
+  </a>
+
+  <a class="hero-slide" href="/detail-layanan.html?layanan=coating">
+    <img src="/assets/images/waterproofing_coating.jpg" alt="Waterproofing Coating">
+    <span class="hero-caption">
+      <small>LAYANAN SBM · 02</small>
+      <strong>Waterproofing Coating</strong>
+      <span>Pelapisan kedap air untuk mencegah rembesan.</span>
+    </span>
+  </a>
+
+  <a class="hero-slide" href="/detail-layanan.html?layanan=injeksi">
+    <img src="/assets/images/injeksi_beton.jpg" alt="Injeksi Beton">
+    <span class="hero-caption">
+      <small>LAYANAN SBM · 03</small>
+      <strong>Injeksi Beton</strong>
+      <span>Penanganan retak dan kebocoran pada beton.</span>
+    </span>
+  </a>
+
+  <a class="hero-slide" href="/detail-layanan.html?layanan=grouting">
+    <img src="/assets/images/grouting_system.jpg" alt="Grouting System">
+    <span class="hero-caption">
+      <small>LAYANAN SBM · 04</small>
+      <strong>Grouting System</strong>
+      <span>Pengisian rongga dan celah struktur bangunan.</span>
+    </span>
+  </a>
+
+  <a class="hero-slide" href="/detail-layanan.html?layanan=epoxy">
+    <img src="/assets/images/epoxy_lantai.jpg" alt="Epoxy Lantai">
+    <span class="hero-caption">
+      <small>LAYANAN SBM · 05</small>
+      <strong>Epoxy Lantai</strong>
+      <span>Pelapisan lantai untuk area kerja dan industri.</span>
+    </span>
+  </a>
+
+  <a class="hero-slide" href="/detail-layanan.html?layanan=coring">
+    <img src="/assets/images/coring_beton.jpg" alt="Coring Beton">
+    <span class="hero-caption">
+      <small>LAYANAN SBM · 06</small>
+      <strong>Coring Beton</strong>
+      <span>Pembuatan lubang beton untuk kebutuhan instalasi.</span>
+    </span>
+  </a>
+
+  <div class="hero-slider-dots">
+    <button type="button" aria-label="Membran Bakar"></button>
+    <button type="button" aria-label="Waterproofing Coating"></button>
+    <button type="button" aria-label="Injeksi Beton"></button>
+    <button type="button" aria-label="Grouting System"></button>
+    <button type="button" aria-label="Epoxy Lantai"></button>
+    <button type="button" aria-label="Coring Beton"></button>
+  </div>
+
+  <span class="hero-slider-hint">KLIK FOTO UNTUK DETAIL LAYANAN ↗</span>
+</div>
+
+</section>
 <section class="trust"><div class="wrap trust-grid">
 <div class="trust-item"><b>Berpengalaman Sejak 2010</b><small>Menangani kebutuhan proyek bangunan</small></div><div class="trust-item"><b>Garansi 1–5 Tahun</b><small>Sesuai jenis pekerjaan dan kesepakatan</small></div><div class="trust-item"><b>Konsultasi & Survey Gratis</b><small>Diskusikan kebutuhan proyek Anda</small></div><div class="trust-item"><b>Jangkauan Seluruh Indonesia</b><small>Depok sebagai home base SBM</small></div>
 </div></section>
