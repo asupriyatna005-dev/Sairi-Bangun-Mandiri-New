@@ -311,11 +311,48 @@ document.getElementById('consultForm').addEventListener('submit',e=>{e.preventDe
 </script>
   
 <script>
-const menu=document.getElementById('menu'),nav=document.getElementById('nav');
-menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'×':'☰'});
-nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰'});
-document.getElementById('year').textContent=new Date().getFullYear();
-document.getElementById('consultForm').addEventListener('submit',e=>{e.preventDefault();const problem=document.getElementById('problem').value;if(!problem)return;const service=document.getElementById('service').value,area=document.getElementById('area').value,detail=document.getElementById('detail').value.trim();let msg='Halo Sairi Bangun Mandiri, saya ingin konsultasi pekerjaan di Depok.\n\nPermasalahan: '+problem;if(service)msg+='\nLayanan diminati: '+service;if(area)msg+='\nLokasi proyek: '+area+', Depok';if(detail)msg+='\nKeterangan: '+detail;msg+='\n\nMohon informasi dan arahan lebih lanjut. Terima kasih.';window.open('https://wa.me/628219797436?text='+encodeURIComponent(msg),'_blank','noopener')});
+(function() {
+  const slider = document.getElementById("heroSlider");
+  if (!slider) return;
+
+  const slides = [...slider.querySelectorAll(".hero-slide")];
+  const dots = [...slider.querySelectorAll(".hero-slider-dots button")];
+
+  let current = 0;
+  let timer;
+
+  function showSlide(index) {
+    current = (index + slides.length) % slides.length;
+
+    slides.forEach((slide, i) => {
+      slide.classList.toggle("active", i === current);
+    });
+
+    dots.forEach((dot, i) => {
+      dot.classList.toggle("active", i === current);
+    });
+  }
+
+  function startSlider() {
+    clearInterval(timer);
+    timer = setInterval(() => {
+      showSlide(current + 1);
+    }, 5000);
+  }
+
+  dots.forEach((dot, i) => {
+    dot.addEventListener("click", () => {
+      showSlide(i);
+      startSlider();
+    });
+  });
+
+  slider.addEventListener("mouseenter", () => clearInterval(timer));
+  slider.addEventListener("mouseleave", startSlider);
+
+  showSlide(0);
+  startSlider();
+})();
 </script>
 </body>
 </html>
