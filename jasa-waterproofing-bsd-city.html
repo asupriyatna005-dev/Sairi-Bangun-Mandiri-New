@@ -148,6 +148,47 @@
   outline-offset: 4px;
 }
 
+/* TOMBOL LIHAT DETAIL - SOLID GOLD */
+.bsd-page #layanan-bsd .bsd-detail-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 11px 19px;
+  margin-top: 5px;
+  background: #F3B719;
+  color: #08294B;
+  border: 1px solid #E5AA0B;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: none;
+  box-shadow: 0 3px 8px rgba(8,41,75,.10);
+  transition: all .25s ease;
+}
+
+.bsd-page #layanan-bsd .bsd-detail-btn:hover {
+  background: #FFC936;
+  color: #08294B;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(243,183,25,.30);
+}
+
+.bsd-page #layanan-bsd .bsd-detail-btn i {
+  font-size: 15px;
+  transition: transform .25s ease;
+}
+
+.bsd-page #layanan-bsd .bsd-detail-btn:hover i {
+  transform: translate(3px,-2px);
+}
+
+.bsd-page #layanan-bsd .bsd-detail-btn:focus-visible {
+  outline: 3px solid #08294B;
+  outline-offset: 3px;
+}
+
 
 /* GALLERY PROMO BSD CITY */
 .bsd-gallery-promo{position:relative;text-align:center;margin:0 auto 28px;max-width:650px;padding:0 12px}
@@ -433,6 +474,54 @@
   }
   }
   
+/* TOMBOL LIHAT DETAIL - SOLID GOLD PREMIUM */
+.bsd-page #layanan-bsd .bsd-detail-btn {
+  position: relative;
+  z-index: 3;
+  pointer-events: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 11px 17px;
+  margin-top: 5px;
+  background: #F3B719;
+  color: #08294B;
+  border: 1px solid #DDA500;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: .15px;
+  line-height: 1.4;
+  box-shadow: 0 4px 10px rgba(8,41,75,.13);
+  transition: all .25s ease;
+}
+
+.bsd-page #layanan-bsd .bsd-detail-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 25px;
+  height: 25px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #08294B;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 800;
+  transition: transform .25s ease;
+}
+
+.bsd-page #layanan-bsd .bsd-card:hover .bsd-detail-btn {
+  background: #FFC936;
+  box-shadow: 0 6px 16px rgba(243,183,25,.35);
+  transform: translateY(-2px);
+}
+
+.bsd-page #layanan-bsd .bsd-card:hover .bsd-detail-arrow {
+  transform: translate(2px,-2px);
+}
+
 </style>
 
 <script type="application/ld+json">
