@@ -545,13 +545,42 @@ footer{background:#061b2d;color:#b8c8d7;padding:45px 0 18px}.footer-grid{display
     display: flex;
   }
 }
+/* LOGO DAN NAMA SBM DI HEADER */
+header .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--navy);
+}
 
+header .logo img {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+}
+
+header .logo .logo-text {
+  display: flex;
+  flex-direction: column;
+  font-size: 19px;
+  font-weight: 900;
+  line-height: 1.15;
+  color: var(--navy);
+}
+
+header .logo .logo-text small {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #b78300;
+}
 
 </style>
 </head>
 <body>
 <header><div class="wrap head">
-<a class="logo" href="/index.html">SAIRI <span>BANGUN MANDIRI</span></a>
+<a class="logo" href="/index.html">   <img src="/assets/images/logo-sbm.jpg" alt="Logo SBM">   <span class="logo-text">     SAIRI     <small>BANGUN MANDIRI</small>   </span> </a>
 <button class="menu" id="menu" aria-label="Buka navigasi" aria-expanded="false">☰</button>
 <nav id="nav"><a href="/index.html">Beranda SBM</a><a href="#layanan">Layanan</a><a href="/portfolio.html">Hasil Pekerjaan</a><a href="#wilayah">Area Depok</a><a href="#lokasi">Lokasi</a><a class="btn" href="#konsultasi">Konsultasi Gratis</a></nav>
 </div></header>
