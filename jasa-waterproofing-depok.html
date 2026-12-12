@@ -169,6 +169,300 @@ footer{background:#061b2d;color:#b8c8d7;padding:45px 0 18px}.footer-grid{display
 @media(max-width:760px){.head{min-height:65px}.menu{display:block;border:0;border-radius:8px;padding:8px 12px;background:#eff5fa;color:var(--navy);font-size:22px}nav{display:none;position:absolute;top:100%;left:0;right:0;background:white;padding:12px 4%;box-shadow:0 12px 20px #08294b18;flex-direction:column;align-items:stretch;gap:0}nav.open{display:flex}nav a{padding:13px 5px;border-bottom:1px solid #edf1f5}.hero{padding:48px 0}.hero-grid,.intro,.map-grid{grid-template-columns:1fr;gap:25px}.hero-photo{height:300px}.section{padding:55px 0}.features{grid-template-columns:1fr 1fr}.areas{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.form-wrap{padding:22px 17px}}
 @media(max-width:480px){.cards{grid-template-columns:1fr}.card{display:grid;grid-template-columns:112px 1fr}.card img{height:100%;min-height:145px}.card-body{padding:13px}.features{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.field.full,.submit,.note{grid-column:1}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}.gallery-pics img{height:80px}.gallery{padding:22px 12px}.wa{width:56px;height:56px;right:16px;bottom:17px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important}}
+
+/* =====================================
+   KEUNGGULAN LAYANAN SBM DEPOK
+===================================== */
+
+#keunggulan-sbm {
+  background: #F4F7FB;
+  padding: 75px 20px;
+  font-family: inherit;
+}
+
+#keunggulan-sbm .keunggulan-container {
+  max-width: 1150px;
+  margin: auto;
+}
+
+#keunggulan-sbm .keunggulan-heading {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 35px;
+}
+
+#keunggulan-sbm .keunggulan-label {
+  display: inline-block;
+  color: #17466F;
+  background: #e4eef7;
+  border: 1px solid #d3e2f0;
+  padding: 8px 17px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  margin-bottom: 15px;
+}
+
+#keunggulan-sbm .keunggulan-heading h2 {
+  color: #17466F;
+  font-size: clamp(26px, 4vw, 38px);
+  line-height: 1.2;
+  margin: 0 0 13px;
+  font-weight: 850;
+}
+
+#keunggulan-sbm .keunggulan-heading p {
+  color: #596B7D;
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+#keunggulan-sbm .keunggulan-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+#keunggulan-sbm .keunggulan-card {
+  background: #FFFFFF;
+  border: 1px solid #DCE4ED;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 8px 25px rgba(23, 70, 111, 0.055);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+#keunggulan-sbm .keunggulan-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 32px rgba(23, 70, 111, 0.12);
+}
+
+#keunggulan-sbm .keunggulan-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 13px;
+  background: #fff0e5;
+  color: #FF7900;
+  font-size: 25px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+#keunggulan-sbm .keunggulan-card h3 {
+  color: #17466F;
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.4;
+  margin: 0 0 9px;
+}
+
+#keunggulan-sbm .keunggulan-card p {
+  color: #596B7D;
+  font-size: 14px;
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* KARTU GARANSI */
+
+#keunggulan-sbm .garansi-card {
+  grid-column: 1 / -1;
+  background: linear-gradient(120deg, #1D5685, #17466F);
+  border: none;
+  color: #FFFFFF;
+  padding: 30px;
+  position: relative;
+  overflow: hidden;
+}
+
+#keunggulan-sbm .garansi-card::after {
+  content: "";
+  position: absolute;
+  width: 230px;
+  height: 230px;
+  right: -75px;
+  top: -100px;
+  border-radius: 50%;
+  background: rgba(255, 121, 0, .10);
+  pointer-events: none;
+}
+
+#keunggulan-sbm .garansi-card .garansi-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+#keunggulan-sbm .garansi-card .keunggulan-icon {
+  background: rgba(255, 121, 0, .16);
+  color: #FF7900;
+  margin: 0;
+}
+
+#keunggulan-sbm .garansi-card .garansi-badge {
+  color: #FF7900;
+  border: 1px solid #FF7900;
+  border-radius: 30px;
+  padding: 7px 13px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+#keunggulan-sbm .garansi-card h3 {
+  color: #FF7900;
+  font-size: 19px;
+  margin-bottom: 5px;
+}
+
+#keunggulan-sbm .garansi-card .garansi-angka {
+  color: #FF7900;
+  text-align: center;
+  font-size: clamp(55px, 9vw, 100px);
+  line-height: 1.05;
+  font-weight: 950;
+  letter-spacing: -3px;
+  margin: 5px 0 12px;
+  text-shadow:
+    0 0 8px rgba(255, 121, 0, .65),
+    0 0 22px rgba(255, 121, 0, .42),
+    0 0 42px rgba(255, 121, 0, .22);
+}
+
+#keunggulan-sbm .garansi-card .garansi-subtitle {
+  color: #FFFFFF;
+  font-size: 20px;
+  text-align: center;
+  font-weight: 850;
+  margin: 0 0 8px;
+}
+
+#keunggulan-sbm .garansi-card .garansi-note {
+  color: #FFFFFF;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* KARTU KONSULTASI */
+
+#keunggulan-sbm .konsultasi-card {
+  background: #FF7900;
+  border-color: #FF7900;
+}
+
+#keunggulan-sbm .konsultasi-card .keunggulan-icon {
+  color: #FFFFFF;
+  background: rgba(255,255,255,.18);
+}
+
+#keunggulan-sbm .konsultasi-card h3,
+#keunggulan-sbm .konsultasi-card p {
+  color: #FFFFFF;
+}
+
+/* KARTU RETAK DAN KEBOCORAN */
+
+#keunggulan-sbm .retak-card {
+  grid-column: 1 / -1;
+  background: #1D5685;
+  border: none;
+  padding: 30px;
+}
+
+#keunggulan-sbm .retak-card h3 {
+  color: #FFFFFF;
+  font-size: clamp(21px, 3vw, 29px);
+  margin-bottom: 10px;
+}
+
+#keunggulan-sbm .retak-card .retak-highlight {
+  color: #FF7900;
+  font-size: 18px;
+  font-weight: 900;
+  margin-bottom: 12px;
+}
+
+#keunggulan-sbm .retak-card p {
+  color: #FFFFFF;
+  max-width: 850px;
+}
+
+/* PENUTUP */
+
+#keunggulan-sbm .keunggulan-closing {
+  text-align: center;
+  color: #17466F;
+  font-size: 21px;
+  font-weight: 900;
+  margin: 30px 0 0;
+}
+
+/* RESPONSIVE HP */
+
+@media (max-width: 650px) {
+  #keunggulan-sbm {
+    padding: 50px 15px;
+  }
+
+  #keunggulan-sbm .keunggulan-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 11px;
+  }
+
+  #keunggulan-sbm .keunggulan-card {
+    padding: 17px;
+    border-radius: 14px;
+  }
+
+  #keunggulan-sbm .garansi-card,
+  #keunggulan-sbm .retak-card {
+    padding: 22px 17px;
+  }
+
+  #keunggulan-sbm .keunggulan-card h3 {
+    font-size: 14px;
+  }
+
+  #keunggulan-sbm .keunggulan-card p {
+    font-size: 12px;
+  }
+
+  #keunggulan-sbm .garansi-card .garansi-angka {
+    font-size: clamp(54px, 14vw, 76px);
+  }
+
+  #keunggulan-sbm .garansi-card .garansi-subtitle {
+    font-size: 16px;
+  }
+
+  #keunggulan-sbm .retak-card h3 {
+    font-size: 20px;
+  }
+
+  #keunggulan-sbm .keunggulan-closing {
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 380px) {
+  #keunggulan-sbm .keunggulan-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #keunggulan-sbm .garansi-card,
+  #keunggulan-sbm .retak-card {
+    grid-column: auto;
+  }
+}
+
 </style>
 </head>
 <body>
@@ -272,6 +566,115 @@ footer{background:#061b2d;color:#b8c8d7;padding:45px 0 18px}.footer-grid{display
 <div class="feature"><h3>Analisa Kondisi</h3><p>Memahami area dan sumber kebocoran sebelum menentukan metode penanganan.</p></div><div class="feature"><h3>Metode Pengerjaan</h3><p>Pilihan sistem disesuaikan dengan kondisi permukaan dan kebutuhan bangunan.</p></div><div class="feature"><h3>Komunikasi Terarah</h3><p>Konsultasi, penawaran, pelaksanaan, hingga serah terima pekerjaan.</p></div></div></div></section>
 <section class="section soft"><div class="wrap"><div class="heading"><p class="kicker">ALUR PEKERJAAN</p><h2>Proses kerja yang jelas dan terarah</h2></div><div class="steps">
 <div class="step"><b>01</b><h3>Konsultasi & Survey</h3><p>Diskusi awal dan pemeriksaan lokasi bila diperlukan.</p></div><div class="step"><b>02</b><h3>Analisa & Perencanaan</h3><p>Identifikasi masalah dan rekomendasi metode.</p></div><div class="step"><b>03</b><h3>Penawaran</h3><p>Ruang lingkup dan biaya disampaikan.</p></div><div class="step"><b>04</b><h3>Pelaksanaan</h3><p>Pekerjaan dilakukan sesuai kesepakatan.</p></div><div class="step"><b>05</b><h3>Serah Terima</h3><p>Pemeriksaan hasil dan penjelasan garansi.</p></div></div></div></section>
+  
+<section id="keunggulan-sbm">
+  <div class="keunggulan-container">
+
+    <div class="keunggulan-heading">
+      <span class="keunggulan-label">KEUNGGULAN LAYANAN SBM</span>
+      <h2>BUKAN SEKADAR MEMPERBAIKI, KAMI MEMBERIKAN SOLUSI.</h2>
+      <p>
+        Solusi profesional untuk kebocoran dan kerusakan
+        bangunan Anda.
+      </p>
+    </div>
+
+    <div class="keunggulan-grid">
+
+      <!-- GARANSI -->
+      <div class="keunggulan-card garansi-card">
+        <div class="garansi-top">
+          <div class="keunggulan-icon">✓</div>
+          <span class="garansi-badge">GARANSI SBM</span>
+        </div>
+
+        <h3>GARANSI PEKERJAAN</h3>
+        <div class="garansi-angka">5 TAHUN</div>
+        <div class="garansi-subtitle">
+          GARANSI HINGGA 5 TAHUN
+        </div>
+        <div class="garansi-note">
+          Sesuai jenis pekerjaan dan ketentuan garansi.
+        </div>
+      </div>
+
+      <!-- KONSULTASI -->
+      <div class="keunggulan-card konsultasi-card">
+        <div class="keunggulan-icon">✉</div>
+        <h3>GRATIS KONSULTASI</h3>
+        <p>
+          Diskusikan masalah kebocoran dan kerusakan
+          bangunan Anda bersama tim SBM.
+        </p>
+      </div>
+
+      <!-- SURVEY -->
+      <div class="keunggulan-card">
+        <div class="keunggulan-icon">⌖</div>
+        <h3>GRATIS SURVEY LOKASI</h3>
+        <p>
+          Survey lokasi tanpa biaya untuk membantu
+          mengetahui kondisi dan kebutuhan penanganan.
+        </p>
+      </div>
+
+      <!-- PENGALAMAN -->
+      <div class="keunggulan-card">
+        <div class="keunggulan-icon">★</div>
+        <h3>BERPENGALAMAN SEJAK 2010</h3>
+        <p>
+          Berpengalaman menangani berbagai kebutuhan
+          waterproofing dan perbaikan bangunan.
+        </p>
+      </div>
+
+      <!-- JANGKAUAN -->
+      <div class="keunggulan-card">
+        <div class="keunggulan-icon">◎</div>
+        <h3>JANGKAUAN SELURUH INDONESIA</h3>
+        <p>
+          Melayani berbagai wilayah Depok, Jabodetabek,
+          hingga seluruh Indonesia.
+        </p>
+      </div>
+
+      <!-- BERAGAM LAYANAN -->
+      <div class="keunggulan-card">
+        <div class="keunggulan-icon">◆</div>
+        <h3>BERAGAM SOLUSI DALAM SATU TIM</h3>
+        <p>
+          Membran Bakar, Coating, Injeksi Beton,
+          Grouting System, Epoxy Lantai, dan Coring Beton.
+        </p>
+      </div>
+
+      <!-- RETAK BANGUNAN -->
+      <div class="keunggulan-card retak-card">
+        <h3>
+          DINDING RETAK? BETON BOCOR? ATAP REMBES?
+        </h3>
+
+        <div class="retak-highlight">
+          JANGAN BIARKAN KERUSAKAN SEMAKIN MELUAS!
+        </div>
+
+        <p>
+          SBM melayani penanganan retak dinding, retak beton,
+          kebocoran dak, rembesan, hingga kerusakan struktur
+          beton dengan metode yang disesuaikan dengan
+          kondisi bangunan.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="keunggulan-closing">
+      BANGUNAN TERLINDUNGI, HATI LEBIH TENANG.
+    </div>
+
+  </div>
+</section>
+
 <section class="section" id="wilayah"><div class="wrap"><div class="heading"><p class="kicker">JANGKAUAN LOKAL</p><h2>Melayani Seluruh Kecamatan di Kota Depok</h2><p>Tim SBM melayani kebutuhan waterproofing dan perbaikan kebocoran bangunan di berbagai kawasan Kota Depok. Hubungi kami untuk konfirmasi jadwal survei.</p></div>
 <div class="areas"><div class="area">Beji<small>Beji, Kukusan, Kemiri Muka</small></div><div class="area">Bojongsari<small>Serua, Pondok Petir, Bojongsari</small></div><div class="area">Cilodong<small>Cilodong, Kalibaru</small></div><div class="area">Cimanggis<small>Mekarsari, Tugu, Harjamukti</small></div><div class="area">Cinere<small>Cinere, Gandul</small></div><div class="area">Cipayung<small>Cipayung, Ratujaya</small></div><div class="area">Limo<small>Limo, Grogol</small></div><div class="area">Pancoran Mas<small>Pancoran Mas, Depok, Depok Jaya</small></div><div class="area">Sawangan<small>Sawangan, Kedaung, Bedahan</small></div><div class="area">Sukmajaya<small>Abadijaya, Mekarjaya, Sukmajaya</small></div><div class="area">Tapos<small>Tapos, Sukatani, Jatijajar</small></div></div></div></section>
 <section class="section soft" id="lokasi"><div class="wrap"><div class="heading"><p class="kicker">HOME BASE SBM</p><h2>Lokasi Sairi Bangun Mandiri di Depok</h2><p>Hubungi tim kami untuk konsultasi dan pengaturan survei lokasi proyek.</p></div><div class="map-grid"><div class="map-copy"><h3>Sairi Bangun Mandiri</h3><p>Jalan H. Mida No. 113, Kelurahan Serua, Kecamatan Bojongsari, Depok, Jawa Barat 16517.</p><p>WhatsApp: <a href="https://wa.me/628219797436">0821 9797 436</a></p><p><a href="https://maps.app.goo.gl/z6by2zJYfafveyHe6" target="_blank" rel="noopener">Buka Google Maps ↗</a></p></div><iframe class="map" title="Peta lokasi home base Sairi Bangun Mandiri" src="https://www.google.com/maps?q=Jalan%20H.%20Mida%20No.%20113%2C%20Serua%2C%20Bojongsari%2C%20Depok&output=embed" loading="lazy"></iframe></div></div></section>
