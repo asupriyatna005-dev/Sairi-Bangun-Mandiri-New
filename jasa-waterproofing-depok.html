@@ -211,7 +211,36 @@ h1{font-size:clamp(38px,5vw,60px);line-height:1.08;letter-spacing:-2px;color:var
 .faq{max-width:850px;margin:auto}.faq details{padding:18px 0;border-bottom:1px solid #dce7ef}.faq summary{cursor:pointer;color:var(--navy);font-weight:800;line-height:1.6}.faq p{color:var(--muted);line-height:1.8;font-size:14px}
 .cta{background:linear-gradient(120deg,var(--navy),var(--blue));color:white;text-align:center;padding:55px 0}.cta h2{font-size:clamp(26px,3vw,36px)}.cta p{max-width:720px;margin:0 auto 22px;line-height:1.8;color:#dce8f2}
 footer{background:#061b2d;color:#b8c8d7;padding:45px 0 18px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:25px}footer h3{color:white;font-size:14px}footer p,footer a{font-size:12px;line-height:1.8;color:#b8c8d7}footer a{display:block}.copyright{border-top:1px solid #ffffff25;margin-top:25px;padding-top:15px;font-size:11px}
-.wa{position:fixed;right:22px;bottom:22px;z-index:30;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:#20c96a;color:white;font-size:28px;box-shadow:0 5px 18px #0003;animation:pulse 2s infinite}@keyframes pulse{70%{box-shadow:0 0 0 13px #20c96a00,0 5px 18px #0003}}
+
+.wa{
+  position:fixed;
+  right:22px;
+  bottom:22px;
+  z-index:30;
+  width:60px;
+  height:60px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  background:#25D366;
+  color:#fff;
+  text-decoration:none;
+  box-shadow:0 5px 18px #0003;
+  animation:pulse 2s infinite;
+}
+
+.wa svg{
+  width:34px;
+  height:34px;
+  display:block;
+}
+
+@keyframes pulse{
+  70%{
+    box-shadow:0 0 0 13px #25D36600,0 5px 18px #0003;
+  }
+}
+
 @media(max-width:900px){.trust-grid{grid-template-columns:repeat(2,1fr)}.cards{grid-template-columns:repeat(2,1fr)}.areas{grid-template-columns:repeat(3,1fr)}.steps{grid-template-columns:repeat(3,1fr)}.footer-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:760px){.head{min-height:65px}.menu{display:block;border:0;border-radius:8px;padding:8px 12px;background:#eff5fa;color:var(--navy);font-size:22px}nav{display:none;position:absolute;top:100%;left:0;right:0;background:white;padding:12px 4%;box-shadow:0 12px 20px #08294b18;flex-direction:column;align-items:stretch;gap:0}nav.open{display:flex}nav a{padding:13px 5px;border-bottom:1px solid #edf1f5}.hero{padding:48px 0}.hero-grid,.intro,.map-grid{grid-template-columns:1fr;gap:25px}.hero-photo{height:300px}.section{padding:55px 0}.features{grid-template-columns:1fr 1fr}.areas{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.form-wrap{padding:22px 17px}}
 @media(max-width:480px){.cards{grid-template-columns:1fr}.card{display:grid;grid-template-columns:112px 1fr}.card img{height:100%;min-height:145px}.card-body{padding:13px}.features{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.field.full,.submit,.note{grid-column:1}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}.gallery-pics img{height:80px}.gallery{padding:22px 12px}.wa{width:56px;height:56px;right:16px;bottom:17px}}
@@ -744,7 +773,7 @@ footer{background:#061b2d;color:#b8c8d7;padding:45px 0 18px}.footer-grid{display
 <div><h3>Layanan</h3><a href="/detail-layanan.html?layanan=membran">Membran Bakar</a><a href="/detail-layanan.html?layanan=coating">Waterproofing Coating</a><a href="/detail-layanan.html?layanan=injeksi">Injeksi Beton</a><a href="/detail-layanan.html?layanan=grouting">Grouting System</a><a href="/detail-layanan.html?layanan=epoxy">Epoxy Lantai</a><a href="/detail-layanan.html?layanan=coring">Coring Beton</a></div>
 <div><h3>Hubungi Kami</h3><p>Jalan H. Mida No. 113, Serua, Bojongsari, Depok, Jawa Barat 16517</p><a href="https://wa.me/628219797436">WhatsApp 0821 9797 436</a><a href="https://maps.app.goo.gl/z6by2zJYfafveyHe6">Google Maps</a><a href="https://www.instagram.com/sairibangunmandiri/">Instagram @sairibangunmandiri</a></div>
 </div><div class="copyright">© <span id="year"></span> Sairi Bangun Mandiri. Seluruh hak cipta dilindungi.</div></div></footer>
-<a class="wa" href="https://wa.me/628219797436?text=Halo%20SBM%2C%20saya%20ingin%20konsultasi%20pekerjaan%20di%20Depok." target="_blank" rel="noopener" aria-label="Chat WhatsApp SBM">✆</a>
+<a class="wa" href="https://wa.me/628219797436?text=Halo%20SBM%2C%20saya%20ingin%20konsultasi%20pekerjaan%20di%20Depok." target="_blank" rel="noopener" aria-label="Chat WhatsApp SBM">   <svg viewBox="0 0 32 32" aria-hidden="true">     <path fill="currentColor" d="M16.02 3C8.86 3 3.04 8.79 3.04 15.92c0 2.28.6 4.51 1.73 6.49L3 29l6.78-1.76a13.05 13.05 0 0 0 6.24 1.58h.01c7.16 0 12.98-5.79 12.98-12.92A12.85 12.85 0 0 0 16.02 3Zm0 23.62c-1.95 0-3.86-.52-5.53-1.51l-.4-.24-4.02 1.04 1.07-3.9-.26-.41a10.66 10.66 0 0 1-1.64-5.68c0-5.93 4.84-10.75 10.79-10.75 2.88 0 5.59 1.12 7.63 3.16a10.67 10.67 0 0 1 3.16 7.61c0 5.93-4.84 10.75-10.8 10.75Zm5.92-8.05c-.32-.16-1.9-.94-2.2-1.05-.3-.11-.51-.16-.72.16-.21.32-.83 1.05-1.02 1.27-.19.21-.38.24-.7.08-.32-.16-1.35-.5-2.57-1.59-.95-.84-1.6-1.88-1.79-2.2-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.57-.08-.16-.72-1.73-.99-2.37-.26-.62-.52-.54-.72-.55h-.62c-.21 0-.56.08-.86.4-.3.32-1.13 1.1-1.13 2.67s1.16 3.1 1.32 3.31c.16.21 2.28 3.47 5.53 4.86.77.33 1.37.53 1.84.68.77.24 1.47.21 2.02.13.62-.09 1.9-.78 2.17-1.53.27-.76.27-1.41.19-1.54-.08-.13-.3-.21-.62-.37Z"/>   </svg> </a>
 <script>
 const menu=document.getElementById('menu'),nav=document.getElementById('nav');
 menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'×':'☰'});
