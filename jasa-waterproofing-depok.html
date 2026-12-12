@@ -18,8 +18,55 @@
 body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink)}a{text-decoration:none}
 .wrap{width:min(1160px,92%);margin:auto}.section{padding:72px 0}.soft{background:linear-gradient(135deg,#f5faff,#eaf4fc)}
 header{position:sticky;top:0;z-index:20;background:#ffffffed;backdrop-filter:blur(10px);border-bottom:1px solid #e2ebf3}
+
+/* HEADER NAVIGATION BUTTON */
+header nav {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+header nav a:not(.btn) {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 13px;
+  border-radius: 7px;
+  color: #17466F;
+  font-weight: 700;
+  text-decoration: none;
+  background: rgba(23, 70, 111, .055);
+  transition: background .3s ease, color .3s ease, transform .3s ease;
+}
+
+/* GARIS GOLD BERJALAN */
+header nav a:not(.btn)::after {
+  content: "";
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 4px;
+  height: 2px;
+  background: #FFC62D;
+  border-radius: 5px;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform .35s ease;
+}
+
+/* HOVER */
+header nav a:not(.btn):hover {
+  background: rgba(255, 198, 45, .20);
+  color: #08294b;
+  transform: translateY(-2px);
+}
+
+header nav a:not(.btn):hover::after {
+  transform: scaleX(1);
+}
+
 .head{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}.logo{font-size:20px;font-weight:900;color:var(--navy)}.logo span{color:#b78300}
-nav{display:flex;align-items:center;gap:22px}nav a{font-size:13px;font-weight:700;color:var(--navy)}.menu{display:none}
+nav{display:flex;align-items:center;gap:9px}nav a{font-size:13px;font-weight:700;color:var(--navy)}.menu{display:none}
 .btn{display:inline-flex;align-items:center;justify-content:center;background:var(--gold);color:var(--navy);font-weight:900;padding:14px 20px;border-radius:10px;box-shadow:0 8px 20px #b7811930}
 .btn.outline{background:white;border:1px solid #cbdbe8;box-shadow:none}
 .hero{padding:72px 0;background:radial-gradient(circle at 85% 20%,#d9edfc,transparent 32%),linear-gradient(115deg,#f8fbff,#edf6fd 60%,white)}
