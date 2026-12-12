@@ -890,8 +890,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
 document.getElementById('consultForm').addEventListener('submit', e => {
   e.preventDefault();
 
-  const problem = document.getElementById('problem').value;
-  if (!problem) return;
+  const problem = document.getElementById('problem').value || 'Belum ditentukan';
 
   const service = document.getElementById('service').value;
   const area = document.getElementById('area').value;
