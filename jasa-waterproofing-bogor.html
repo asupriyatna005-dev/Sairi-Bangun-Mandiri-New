@@ -204,8 +204,37 @@ section h2{font-size:clamp(30px,4vw,44px);margin-bottom:14px}
 .gal figure{margin:0}
 .gal figcaption{margin-top:10px;font-size:14px;color:var(--mut)}
 .faq{max-width:900px}
-details{background:#fff;border-radius:18px;border:2px solid transparent;margin-bottom:12px}
-details[open]{border-color:var(--amber)}
+details{
+  background:linear-gradient(
+    135deg,
+    #f2f8fd 0%,
+    #e4f1fc 55%,
+    #dceaf7 100%
+  );
+  border-radius:18px;
+  border:1px solid #c9deef;
+  margin-bottom:14px;
+  box-shadow:0 5px 16px rgba(8,41,75,.05);
+  transition:all .25s ease;
+}
+
+details:hover{
+  background:linear-gradient(
+    135deg,
+    #eaf5ff 0%,
+    #dceeff 100%
+  );
+  border-color:#a9cce9;
+}
+
+details[open]{
+  border-color:var(--amber);
+  background:linear-gradient(
+    135deg,
+    #eaf5ff 0%,
+    #dceeff 100%
+  );
+}
 summary{display:flex;align-items:center;gap:16px;min-height:64px;padding:16px 24px;cursor:pointer;list-style:none;font:700 18px 'Space Grotesk',sans-serif;color:var(--g)}
 summary::-webkit-details-marker{display:none}
 summary::after{content:"+";margin-left:auto;font-size:28px;color:var(--amberd);transition:transform .2s}
