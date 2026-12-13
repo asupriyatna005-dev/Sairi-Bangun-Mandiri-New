@@ -2306,31 +2306,31 @@ document.addEventListener("DOMContentLoaded", function () {
   if (yearElement) {
     yearElement.textContent = new Date().getFullYear();
   }
+ 
+const consultForm = document.getElementById("bsdConsultForm");
 
-  const consultForm = document.getElementById("bsdConsultForm");
+if (consultForm) {
+  consultForm.addEventListener("submit", function(e) {
+    e.preventDefault();
 
-  if (consultForm) {
-    consultForm.addEventListener("submit", function(e) {
-      e.preventDefault();
+    const masalah = document.getElementById("bsdMasalah").value;
+    const layanan = document.getElementById("bsdLayanan").value;
+    const area = document.getElementById("bsdArea").value;
+    const pesan = document.getElementById("bsdPesan").value.trim();
 
-      const nama = document.getElementById("bsdNama").value.trim();
-      const whatsapp = document.getElementById("bsdWhatsapp").value.trim();
-      const masalah = document.getElementById("bsdMasalah").value;
-      const layanan = document.getElementById("bsdLayanan").value;
-      const pesan = document.getElementById("bsdPesan").value.trim();
+    const isiPesan =
+      "Halo Sairi Bangun Mandiri, saya ingin konsultasi proyek di BSD City.\n\n" +
+      "Permasalahan: " + (masalah || "-") + "\n" +
+      "Layanan yang Dibutuhkan: " + (layanan || "Belum tahu / minta rekomendasi") + "\n" +
+      "Lokasi Proyek: " + (area || "-") + "\n" +
+      "Pesan Tambahan: " + (pesan || "-");
 
-      const isiPesan =
-        "Halo Sairi Bangun Mandiri, saya ingin konsultasi proyek di BSD City.\n\n" +
-        "Nama Lengkap: " + nama + "\n" +
-        "Nomor WhatsApp: " + whatsapp + "\n" +
-        "Permasalahan: " + masalah + "\n" +
-        "Layanan yang Dibutuhkan: " + layanan + "\n" +
-        "Pesan Tambahan: " + (pesan || "-");
+    const url = "https://wa.me/628219797436?text=" + encodeURIComponent(isiPesan);
 
-      const url = "https://wa.me/628219797436?text=" + encodeURIComponent(isiPesan);
-      window.open(url, "_blank", "noopener");
-    });
-  }
+    window.open(url, "_blank");
+  });
+}
+
 });
 </script>
 
