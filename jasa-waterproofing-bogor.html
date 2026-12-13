@@ -376,12 +376,59 @@ header.nav nav a:hover::after{
   }
 }
 
+/* RUNNING TEXT WILAYAH BOGOR */
+.top{
+  overflow:hidden;
+  background:#08294b;
+  color:#ffffff;
+  padding:11px 0;
+}
+
+.top-running{
+  width:100%;
+  overflow:hidden;
+  white-space:nowrap;
+}
+
+.top-track{
+  display:flex;
+  width:max-content;
+  animation:bogor-marquee 75s linear infinite;
+}
+
+.top-track span{
+  flex-shrink:0;
+  padding-right:60px;
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:.35px;
+}
+
+@keyframes bogor-marquee{
+  from{
+    transform:translateX(0);
+  }
+  to{
+    transform:translateX(-50%);
+  }
+}
+
+.top:hover .top-track{
+  animation-play-state:paused;
+}
+
+@media(prefers-reduced-motion:reduce){
+  .top-track{
+    animation:none;
+  }
+}
+
 </style>
 </head>
 <body>
 <a class="skip" href="#layanan">Langsung ke layanan</a>
 
-<div class="top"><div class="wrap"><span>Melayani Kota &amp; Kabupaten Bogor · Sentul · Cibinong · Dramaga</span><span>Survei gratis · Sejak 2010 · Garansi hingga 5 tahun*</span></div></div>
+ <div class="top">   <div class="top-running">     <div class="top-track">       <span>         MELAYANI KOTA BOGOR: Bogor Barat · Bogor Timur · Bogor Utara · Bogor Selatan · Bogor Tengah · Tanah Sareal         &nbsp; | &nbsp;         KABUPATEN BOGOR: Cibinong · Sentul · Babakan Madang · Citeureup · Gunung Putri · Cileungsi · Jonggol · Sukaraja · Sukamakmur · Bojonggede · Tajurhalang · Kemang · Parung · Gunung Sindur · Rumpin · Dramaga · Ciampea · Cibungbulang · Leuwiliang · Leuwisadeng · Jasinga · Cigudeg · Tenjo · Cariu · Tanjungsari · Klapanunggal · Ciseeng · Parung Panjang · Nanggung · Sukajaya · Ciawi · Megamendung · Cisarua · Caringin · Cigombong · Cijeruk · Ciomas · Tamansari · Pamijahan · Tenjolaya · Rancabungur         &nbsp; | &nbsp;         SURVEI GRATIS · SEJAK 2010 · GARANSI HINGGA 5 TAHUN*       </span>       <span aria-hidden="true">         MELAYANI KOTA BOGOR: Bogor Barat · Bogor Timur · Bogor Utara · Bogor Selatan · Bogor Tengah · Tanah Sareal         &nbsp; | &nbsp;         KABUPATEN BOGOR: Cibinong · Sentul · Babakan Madang · Citeureup · Gunung Putri · Cileungsi · Jonggol · Sukaraja · Sukamakmur · Bojonggede · Tajurhalang · Kemang · Parung · Gunung Sindur · Rumpin · Dramaga · Ciampea · Cibungbulang · Leuwiliang · Leuwisadeng · Jasinga · Cigudeg · Tenjo · Cariu · Tanjungsari · Klapanunggal · Ciseeng · Parung Panjang · Nanggung · Sukajaya · Ciawi · Megamendung · Cisarua · Caringin · Cigombong · Cijeruk · Ciomas · Tamansari · Pamijahan · Tenjolaya · Rancabungur         &nbsp; | &nbsp;         SURVEI GRATIS · SEJAK 2010 · GARANSI HINGGA 5 TAHUN*       </span>     </div>   </div> </div>
 
 <header class="nav"><div class="wrap">
 <a class="brand" href="/" aria-label="Sairi Bangun Mandiri, beranda">
