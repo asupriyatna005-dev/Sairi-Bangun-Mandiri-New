@@ -344,7 +344,67 @@
   }
 }
 
-    
+  /* =====================================
+   HEADER MENU BUTTON DETAIL LAYANAN
+===================================== */
+
+.site-header .nav > a:not(.btn),
+.site-header .nav .nav-dropdown-toggle {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 15px;
+  border-radius: 7px;
+  background: #e6f0fa;
+  color: #08294b;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background .25s ease, color .25s ease;
+}
+
+/* GARIS ANIMASI */
+.site-header .nav > a:not(.btn)::after,
+.site-header .nav .nav-dropdown-toggle::after {
+  content: "";
+  position: absolute;
+  right: 12px;
+  bottom: 5px;
+  left: 12px;
+  height: 2px;
+  background: #f3b719;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform .3s ease;
+}
+
+/* HOVER */
+.site-header .nav > a:not(.btn):hover,
+.site-header .nav .nav-dropdown-toggle:hover {
+  background: #d5e7f8;
+  color: #08294b;
+}
+
+.site-header .nav > a:not(.btn):hover::after,
+.site-header .nav .nav-dropdown-toggle:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* MENU DROPDOWN */
+.site-header .nav .nav-dropdown {
+  position: relative;
+}
+
+.site-header .nav .nav-dropdown-toggle {
+  cursor: pointer;
+}
+
+/* TOMBOL WHATSAPP TETAP MENGGUNAKAN STYLE ASLINYA */
+.site-header .nav > a.btn {
+  border-radius: 7px;
+}  
   </style>
 </head>
 <body>
