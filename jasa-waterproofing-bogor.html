@@ -101,9 +101,32 @@ img{max-width:100%;height:auto}
 .top{background:var(--g);color:var(--mint);font-size:13px;padding:10px 0}
 .top .wrap{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
 header.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:18px;padding-bottom:18px}
-.brand{display:flex;align-items:center;gap:12px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;line-height:1.1;color:var(--g)}
-.brand small{display:block;font-weight:500;font-size:12px;color:var(--mut);letter-spacing:.08em}
-.logo{width:44px;height:44px;border-radius:12px;background:var(--g);display:grid;place-items:center}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font-family:'Space Grotesk',sans-serif;
+  font-weight:700;
+  font-size:20px;
+  line-height:1.1;
+  color:var(--g);
+}
+
+.brand img{
+  width:54px;
+  height:54px;
+  object-fit:contain;
+  display:block;
+}
+
+.brand small{
+  display:block;
+  font-weight:600;
+  font-size:11px;
+  color:var(--mut);
+  letter-spacing:.12em;
+  margin-top:4px;
+}
 nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-weight:500}
 nav a{padding:8px 0}
 nav a:hover{color:var(--amberd)}
@@ -230,8 +253,9 @@ footer{background:var(--ink);color:var(--sage);padding:64px 0 28px;font-size:15p
 
 <header class="nav"><div class="wrap">
 <a class="brand" href="/" aria-label="Sairi Bangun Mandiri, beranda">
-<span class="logo"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F4A62A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3C8 8 5.5 11 5.5 14.5a6.5 6.5 0 0 0 13 0C18.5 11 16 8 12 3z"/></svg></span>
-<span>Sairi Bangun Mandiri<small>WATERPROOFING BOGOR</small></span></a>
+  <img src="/assets/images/logo-sbm.jpg" alt="Logo Sairi Bangun Mandiri">
+  <span>SAIRI<small>BANGUN MANDIRI</small></span>
+</a>
 <nav aria-label="Menu utama"><ul>
 <li><a href="#layanan">Layanan</a></li><li><a href="#proses">Cara Kerja</a></li><li><a href="#galeri">Galeri Proyek</a></li><li><a href="#faq">FAQ</a></li><li><a href="#kontak">Kontak</a></li></ul></nav>
 <a class="btn btn-amber" href="https://wa.me/628219797436?text=Halo%20SBM%2C%20saya%20ingin%20survei%20gratis." rel="noopener">Survei Gratis</a>
@@ -269,6 +293,8 @@ footer{background:var(--ink);color:var(--sage);padding:64px 0 28px;font-size:15p
 <button class="tab" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1"><span>Injeksi Beton</span>→</button>
 <button class="tab" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1"><span>Waterproofing Coating</span>→</button>
 <button class="tab" role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1"><span>Coring Beton</span>→</button>
+<button class="tab" role="tab" id="t5" aria-controls="p5" aria-selected="false" tabindex="-1"><span>Grouting System</span>→</button>
+<button class="tab" role="tab" id="t6" aria-controls="p6" aria-selected="false" tabindex="-1"><span>Epoxy Lantai</span>→</button>
 </div>
 
 <article class="panel" role="tabpanel" id="p1" aria-labelledby="t1">
@@ -338,6 +364,81 @@ footer{background:var(--ink);color:var(--sage);padding:64px 0 28px;font-size:15p
 <a class="btn btn-dark" href="https://wa.me/628219797436?text=Halo%20SBM%2C%20saya%20ingin%20konsultasi%20Coring%20Beton%20di%20Bogor." rel="noopener">Tanya Coring Beton via WhatsApp</a>
 </div>
 </article>
+  
+<article class="panel" role="tabpanel" id="p5" aria-labelledby="t5" hidden>
+  <div class="panel-visual" style="--panel-image:url('/assets/images/grouting_system.jpg')">
+    <p class="tag">Pengisian rongga &amp; perkuatan</p>
+    <h3>Jasa Grouting System Bogor</h3>
+    <p>Pengisian celah dan rongga pada struktur menggunakan material grout yang sesuai untuk membantu memperbaiki kestabilan dan kepadatan konstruksi.</p>
+  </div>
+  <div class="panel-content">
+    <div class="cols">
+      <div>
+        <h4>Pilihan metode</h4>
+        <ul class="var">
+          <li>Cementitious Grouting</li>
+          <li>Non-Shrink Grout</li>
+          <li>Grouting Area Mesin</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Cocok untuk</h4>
+        <ul class="tags">
+          <li>Base plate</li>
+          <li>Fondasi mesin</li>
+          <li>Rongga beton</li>
+          <li>Struktur bangunan</li>
+        </ul>
+      </div>
+    </div>
+    <h4>Tahapan pengerjaan</h4>
+    <ol class="steps">
+      <li>Survei dan identifikasi area</li>
+      <li>Persiapan permukaan</li>
+      <li>Pencampuran dan aplikasi grout</li>
+      <li>Curing dan pemeriksaan hasil</li>
+    </ol>
+    <a class="btn btn-dark" href="https://wa.me/628219797436?text=Halo%20SBM%2C%20saya%20ingin%20konsultasi%20Grouting%20System%20di%20Bogor." rel="noopener">Tanya Grouting System via WhatsApp</a>
+  </div>
+</article>
+
+<article class="panel" role="tabpanel" id="p6" aria-labelledby="t6" hidden>
+  <div class="panel-visual" style="--panel-image:url('/assets/images/epoxy_lantai.jpg')">
+    <p class="tag">Pelapis lantai protektif</p>
+    <h3>Jasa Epoxy Lantai Bogor</h3>
+    <p>Pelapisan lantai beton dengan sistem epoxy untuk menghasilkan permukaan yang lebih rapi, kuat, dan mudah dibersihkan sesuai kebutuhan area.</p>
+  </div>
+  <div class="panel-content">
+    <div class="cols">
+      <div>
+        <h4>Pilihan metode</h4>
+        <ul class="var">
+          <li>Epoxy Coating</li>
+          <li>Self-Leveling Epoxy</li>
+          <li>Epoxy Primer &amp; Top Coat</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Cocok untuk</h4>
+        <ul class="tags">
+          <li>Gudang</li>
+          <li>Pabrik</li>
+          <li>Area parkir</li>
+          <li>Ruang komersial</li>
+        </ul>
+      </div>
+    </div>
+    <h4>Tahapan pengerjaan</h4>
+    <ol class="steps">
+      <li>Survei kondisi lantai</li>
+      <li>Persiapan dan grinding</li>
+      <li>Aplikasi primer dan epoxy</li>
+      <li>Curing dan pemeriksaan akhir</li>
+    </ol>
+    <a class="btn btn-dark" href="https://wa.me/628219797436?text=Halo%20SBM%2C%20saya%20ingin%20konsultasi%20Epoxy%20Lantai%20di%20Bogor." rel="noopener">Tanya Epoxy Lantai via WhatsApp</a>
+  </div>
+</article>
+
 </div>
 </div></section>
 
