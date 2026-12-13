@@ -2088,63 +2088,76 @@
       <p>Konsultasikan kondisi bangunan Anda bersama Sairi Bangun Mandiri. Isi formulir berikut dan tim kami akan membantu memberikan informasi serta solusi yang sesuai dengan kebutuhan proyek Anda.</p>
     </div>
 
-    <div class="bsd-consult-form-wrapper">
-      <form id="bsdConsultForm" class="bsd-consult-form">
-        <div class="bsd-form-group">
-          <label for="bsdNama">Nama Lengkap <span>*</span></label>
-          <input type="text" id="bsdNama" name="nama" placeholder="Masukkan nama lengkap" required>
-        </div>
+   
+<div class="bsd-consult-form-wrapper">
+  <form id="bsdConsultForm" class="bsd-consult-form">
 
-        <div class="bsd-form-group">
-          <label for="bsdWhatsapp">Nomor WhatsApp <span>*</span></label>
-          <input type="tel" id="bsdWhatsapp" name="whatsapp" placeholder="Contoh: 081234567890" required>
-        </div>
-
-        <div class="bsd-form-group">
-          <label for="bsdMasalah">Permasalahan yang Dihadapi <span>*</span></label>
-          <select id="bsdMasalah" name="masalah" required>
-            <option value="">Pilih Permasalahan</option>
-            <option>Dak beton bocor</option>
-            <option>Atap atau rooftop bocor</option>
-            <option>Dinding rembes atau bocor</option>
-            <option>Kamar mandi bocor</option>
-            <option>Kolam renang bocor</option>
-            <option>Kolam ikan bocor</option>
-            <option>Beton retak</option>
-            <option>Lantai bermasalah</option>
-            <option>Basement bocor</option>
-            <option>Lainnya</option>
-          </select>
-        </div>
-
-        <div class="bsd-form-group">
-          <label for="bsdLayanan">Layanan yang Dibutuhkan <span>*</span></label>
-          <select id="bsdLayanan" name="layanan" required>
-            <option value="">Pilih Layanan</option>
-            <option>Membran Bakar</option>
-            <option>Waterproofing Coating</option>
-            <option>Injeksi Beton</option>
-            <option>Grouting System</option>
-            <option>Epoxy Lantai</option>
-            <option>Coring Beton</option>
-            <option>Belum tahu / Minta rekomendasi</option>
-            <option>Lainnya</option>
-          </select>
-        </div>
-
-        <div class="bsd-form-group">
-          <label for="bsdPesan">Pesan Tambahan</label>
-          <textarea id="bsdPesan" name="pesan" rows="4" placeholder="Ceritakan kondisi bangunan atau kebutuhan proyek Anda..."></textarea>
-        </div>
-
-        <button type="submit" class="bsd-submit-btn">
-          Kirim Pesan via WhatsApp
-          <span>↗</span>
-        </button>
-
-        <p class="bsd-form-note">Formulir ini akan membuka WhatsApp dengan pesan konsultasi yang sudah disiapkan.</p>
-      </form>
+    <div class="bsd-form-group">
+      <label for="bsdMasalah">Apa masalah yang ingin dikonsultasikan?</label>
+      <select id="bsdMasalah" name="masalah">
+        <option value="">Pilih permasalahan</option>
+        <option>Dak beton bocor</option>
+        <option>Atap atau dinding rembes</option>
+        <option>Waterproofing area bangunan</option>
+        <option>Beton retak atau bocor</option>
+        <option>Kamar mandi bocor</option>
+        <option>Kolam renang bocor</option>
+        <option>Kolam ikan bocor</option>
+        <option>Epoxy lantai</option>
+        <option>Coring beton</option>
+        <option>Lainnya</option>
+      </select>
     </div>
+
+    <div class="bsd-form-group">
+      <label for="bsdLayanan">Layanan yang diminati (opsional)</label>
+      <select id="bsdLayanan" name="layanan">
+        <option value="">Belum tahu / minta rekomendasi</option>
+        <option>Membran Bakar</option>
+        <option>Waterproofing Coating</option>
+        <option>Injeksi Beton</option>
+        <option>Grouting System</option>
+        <option>Epoxy Lantai</option>
+        <option>Coring Beton</option>
+      </select>
+    </div>
+
+    <div class="bsd-form-group">
+      <label for="bsdArea">Lokasi proyek (opsional)</label>
+      <select id="bsdArea" name="area">
+        <option value="">Pilih lokasi proyek</option>
+        <option>BSD City</option>
+        <option>Serpong</option>
+        <option>Serpong Utara</option>
+        <option>Setu</option>
+        <option>Pagedangan</option>
+        <option>Cisauk</option>
+        <option>Kelapa Dua</option>
+        <option>Legok</option>
+        <option>Pamulang</option>
+        <option>Tangerang Selatan</option>
+        <option>Kota Tangerang</option>
+        <option>Luar Jabodetabek</option>
+      </select>
+    </div>
+
+    <div class="bsd-form-group">
+      <label for="bsdPesan">Ceritakan kondisi bangunan (opsional)</label>
+      <textarea id="bsdPesan" name="pesan" rows="4" placeholder="Contoh: dak beton rembes saat hujan, luas area sekitar 80 m²..."></textarea>
+    </div>
+
+    <button type="submit" class="bsd-submit-btn">
+      Lanjutkan Konsultasi via WhatsApp
+      <span>↗</span>
+    </button>
+
+    <p class="bsd-form-note">
+      WhatsApp akan terbuka dengan pesan yang sudah disiapkan.
+    </p>
+
+  </form>
+</div>
+
 
     <div class="bsd-contact-address">
       <p>
