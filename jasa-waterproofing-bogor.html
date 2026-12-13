@@ -305,6 +305,77 @@ header.nav::after{
     #F3B719 100%
   );
 }
+  
+/* HEADER MENU - SBM BOGOR */
+header.nav nav{
+  margin-left:auto;
+}
+
+header.nav nav ul{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+header.nav nav a{
+  position:relative;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:10px 15px;
+  border-radius:10px;
+  background:#e4f1fc;
+  border:1px solid #c7def1;
+  color:#08294b;
+  font-weight:700;
+  font-size:14px;
+  overflow:hidden;
+  transition:all .25s ease;
+}
+
+/* GARIS GOLD BERGERAK KANAN KE KIRI */
+header.nav nav a::after{
+  content:"";
+  position:absolute;
+  bottom:0;
+  right:0;
+  width:100%;
+  height:3px;
+  background:#f3b719;
+  transform:scaleX(0);
+  transform-origin:right;
+  transition:transform .35s ease;
+}
+
+header.nav nav a:hover{
+  background:#08294b;
+  color:#ffffff;
+  border-color:#08294b;
+  box-shadow:0 4px 12px rgba(8,41,75,.16);
+  transform:translateY(-2px);
+}
+
+header.nav nav a:hover::after{
+  transform:scaleX(1);
+  transform-origin:left;
+}
+
+@media(max-width:900px){
+  header.nav nav{
+    margin-left:0;
+  }
+
+  header.nav nav ul{
+    flex-wrap:wrap;
+    gap:8px;
+  }
+
+  header.nav nav a{
+    padding:8px 12px;
+    font-size:13px;
+  }
+}
+
 </style>
 </head>
 <body>
