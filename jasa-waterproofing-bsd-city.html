@@ -1238,6 +1238,296 @@
     transition:none;
   }
 }
+
+/* =====================================
+   KEUNGGULAN LAYANAN SBM DEPOK
+===================================== */
+
+#keunggulan-sbm {
+  background: #F4F7FB;
+  padding: 75px 20px;
+  font-family: inherit;
+}
+
+#keunggulan-sbm .keunggulan-container {
+  max-width: 1150px;
+  margin: auto;
+}
+
+#keunggulan-sbm .keunggulan-heading {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 35px;
+}
+
+#keunggulan-sbm .keunggulan-label {
+  display: inline-block;
+  color: #17466F;
+  background: #e4eef7;
+  border: 1px solid #d3e2f0;
+  padding: 8px 17px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  margin-bottom: 15px;
+}
+
+#keunggulan-sbm .keunggulan-heading h2 {
+  color: #17466F;
+  font-size: clamp(26px, 4vw, 38px);
+  line-height: 1.2;
+  margin: 0 0 13px;
+  font-weight: 850;
+}
+
+#keunggulan-sbm .keunggulan-heading p {
+  color: #596B7D;
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+#keunggulan-sbm .keunggulan-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+#keunggulan-sbm .keunggulan-card {
+  background: #FFFFFF;
+  border: 1px solid #DCE4ED;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 8px 25px rgba(23, 70, 111, 0.055);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+#keunggulan-sbm .keunggulan-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 32px rgba(23, 70, 111, 0.12);
+}
+
+#keunggulan-sbm .keunggulan-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 13px;
+  background: #fff0e5;
+  color: #FFC62D;
+  font-size: 25px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+#keunggulan-sbm .keunggulan-card h3 {
+  color: #17466F;
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.4;
+  margin: 0 0 9px;
+}
+
+#keunggulan-sbm .keunggulan-card p {
+  color: #596B7D;
+  font-size: 14px;
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* KARTU GARANSI */
+
+#keunggulan-sbm .garansi-card {
+  grid-column: 1 / -1;
+  background: linear-gradient(120deg, #1D5685, #17466F);
+  border: none;
+  color: #FFFFFF;
+  padding: 30px;
+  position: relative;
+  overflow: hidden;
+}
+
+#keunggulan-sbm .garansi-card::after {
+  content: "";
+  position: absolute;
+  width: 230px;
+  height: 230px;
+  right: -75px;
+  top: -100px;
+  border-radius: 50%;
+  background: rgba(255, 121, 0, .10);
+  pointer-events: none;
+}
+
+#keunggulan-sbm .garansi-card .garansi-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+#keunggulan-sbm .garansi-card .keunggulan-icon {
+  background: rgba(255, 121, 0, .16);
+  color: #FFC62D;
+  margin: 0;
+}
+
+#keunggulan-sbm .garansi-card .garansi-badge {
+  color: #FFC62D;
+  border: 1px solid #FFC62D;
+  border-radius: 30px;
+  padding: 7px 13px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+#keunggulan-sbm .garansi-card h3 {
+  color: #FFC62D;
+  font-size: 19px;
+  margin-bottom: 5px;
+}
+
+#keunggulan-sbm .garansi-card .garansi-angka {
+  color: #FFC62D;
+  text-align: center;
+  font-size: clamp(55px, 9vw, 100px);
+  line-height: 1.05;
+  font-weight: 950;
+  letter-spacing: -3px;
+  margin: 5px 0 12px;
+}
+
+#keunggulan-sbm .garansi-card .garansi-subtitle {
+  color: #FFFFFF;
+  font-size: 20px;
+  text-align: center;
+  font-weight: 850;
+  margin: 0 0 8px;
+}
+
+#keunggulan-sbm .garansi-card .garansi-note {
+  color: #FFFFFF;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* KARTU KONSULTASI */
+
+#keunggulan-sbm .konsultasi-card {
+  background: #FFC62D;
+  color: #17466F;
+}
+
+#keunggulan-sbm .konsultasi-card .keunggulan-icon {
+  color: #17466F;
+  background: rgba(255,255,255,.28);
+}
+
+#keunggulan-sbm .konsultasi-card h3,
+#keunggulan-sbm .konsultasi-card p {
+  color: #17466F;
+}
+  
+/* KARTU RETAK DAN KEBOCORAN */
+
+#keunggulan-sbm .retak-card {
+  grid-column: 1 / -1;
+  background: #1D5685;
+  border: none;
+  padding: 30px;
+}
+
+#keunggulan-sbm .retak-card h3 {
+  color: #FFFFFF;
+  font-size: clamp(21px, 3vw, 29px);
+  margin-bottom: 10px;
+}
+
+#keunggulan-sbm .retak-card .retak-highlight {
+  color: #FFC62D;
+  font-size: 18px;
+  font-weight: 900;
+  margin-bottom: 12px;
+}
+
+#keunggulan-sbm .retak-card p {
+  color: #FFFFFF;
+  max-width: 850px;
+}
+
+/* PENUTUP */
+
+#keunggulan-sbm .keunggulan-closing {
+  text-align: center;
+  color: #17466F;
+  font-size: 21px;
+  font-weight: 900;
+  margin: 30px 0 0;
+}
+
+/* RESPONSIVE HP */
+
+@media (max-width: 650px) {
+  #keunggulan-sbm {
+    padding: 50px 15px;
+  }
+
+  #keunggulan-sbm .keunggulan-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 11px;
+  }
+
+  #keunggulan-sbm .keunggulan-card {
+    padding: 17px;
+    border-radius: 14px;
+  }
+
+  #keunggulan-sbm .garansi-card,
+  #keunggulan-sbm .retak-card {
+    padding: 22px 17px;
+  }
+
+  #keunggulan-sbm .keunggulan-card h3 {
+    font-size: 14px;
+  }
+
+  #keunggulan-sbm .keunggulan-card p {
+    font-size: 12px;
+  }
+
+  #keunggulan-sbm .garansi-card .garansi-angka {
+    font-size: clamp(54px, 14vw, 76px);
+  }
+
+  #keunggulan-sbm .garansi-card .garansi-subtitle {
+    font-size: 16px;
+  }
+
+  #keunggulan-sbm .retak-card h3 {
+    font-size: 20px;
+  }
+
+  #keunggulan-sbm .keunggulan-closing {
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 380px) {
+  #keunggulan-sbm .keunggulan-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #keunggulan-sbm .garansi-card,
+  #keunggulan-sbm .retak-card {
+    grid-column: auto;
+  }
+}
+   
 </style>
 
 <script type="application/ld+json">
