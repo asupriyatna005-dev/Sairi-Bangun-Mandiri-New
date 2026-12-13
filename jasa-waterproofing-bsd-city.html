@@ -363,25 +363,41 @@
 /* =========================
    GRID DAN KARTU LAYANAN
 ========================= */
-#layanan-bsd{
-  padding-top:8px;
+
+#layanan-bsd {
+  padding-top: 8px;
 }
-#layanan-bsd .container{
-  width:min(1450px,96%);
-  margin:0 auto;
+
+#layanan-bsd .container {
+  width: min(1150px, 92%);
+  margin: 0 auto;
 }
+
+/* JUDUL DAN DESKRIPSI CENTER */
 #layanan-bsd h2,
-#layanan-bsd>.container>p{
-  margin-left:0;
-  text-align:left;
+#layanan-bsd > .container > p {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
 }
-#layanan-bsd .bsd-grid{
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:24px;
-  width:100%;
-  max-width:none;
-  margin:25px 0 0;
+
+#layanan-bsd h2 {
+  max-width: 850px;
+}
+
+#layanan-bsd > .container > p {
+  max-width: 780px;
+  line-height: 1.7;
+}
+
+/* GRID KARTU COMPACT DAN CENTER */
+#layanan-bsd .bsd-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 1050px;
+  margin: 25px auto 0;
 }
 .bsd-page #layanan-bsd .bsd-card{
   position:relative;
