@@ -63,10 +63,152 @@
       width: min(1200px, 92%);
       margin: auto;
     }
+
+/* HEADER BOGOR */
+.bogor-header {
+  width: 100%;
+  background: var(--ivory);
+  border-bottom: 1px solid rgba(23, 74, 58, 0.12);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.header-inner {
+  min-height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.brand-mark {
+  width: 48px;
+  height: 48px;
+  background: var(--forest);
+  color: var(--white);
+  display: grid;
+  place-items: center;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.brand-description {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.35;
+}
+
+.brand-description strong {
+  color: var(--forest);
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+
+.brand-description small {
+  color: #718078;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  margin-top: 4px;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.main-nav a {
+  color: var(--charcoal);
+  font-size: 13px;
+  font-weight: 600;
+  position: relative;
+  padding: 8px 0;
+  transition: color 0.25s ease;
+}
+
+.main-nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background: var(--orange);
+  transition: width 0.3s ease;
+}
+
+.main-nav a:hover {
+  color: var(--forest);
+}
+
+.main-nav a:hover::after {
+  width: 100%;
+}
+
+.header-cta {
+  background: var(--orange);
+  color: var(--charcoal);
+  padding: 12px 19px;
+  font-size: 13px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: 0.25s ease;
+}
+
+.header-cta:hover {
+  background: var(--forest);
+  color: var(--white);
+}
+
+.header-cta span {
+  font-size: 17px;
+}
+
+    
   </style>
 </head>
 
+
 <body>
+
+  <!-- HEADER BOGOR -->
+  <header class="bogor-header">
+    <div class="container header-inner">
+
+      <a href="https://jasaperbaikandakbocor.com/" class="brand">
+        <span class="brand-mark">SBM</span>
+        <span class="brand-description">
+          <strong>SAIRI BANGUN MANDIRI</strong>
+          <small>WATERPROOFING SPECIALIST</small>
+        </span>
+      </a>
+
+      <nav class="main-nav">
+        <a href="#beranda">Beranda</a>
+        <a href="#masalah">Identifikasi Masalah</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#proyek">Proyek</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+
+      <a href="https://wa.me/628219797436"
+         class="header-cta" target="_blank" rel="noopener">
+        Konsultasi <span>↗</span>
+      </a>
+
+    </div>
+  </header>
 
   <!-- KONTEN LANDING PAGE BOGOR AKAN DIBUAT BERTAHAP -->
 
